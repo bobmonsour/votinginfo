@@ -40137,6 +40137,39 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "06:00",
+      "states": {
+        "AK": [
+          {
+            "title": "Alaska's new Democratic governor reignites push for election improvements outgoing Republican vetoed",
+            "source": "Democracy Docket",
+            "url": "https://www.democracydocket.com/news-alerts/alaskas-new-democratic-governor-reignites-push-for-election-improvements-outgoing-republican-vetoed/",
+            "date": "2026-11-28",
+            "summary": "Alaska's incoming Democratic governor, Jonathan Kreiss-Tomkins, is reviving election-improvement legislation that outgoing Republican Gov. Mike Dunleavy had vetoed, with a state senator planning to reintroduce a revised version."
+          }
+        ],
+        "PA": [
+          {
+            "title": "Pennsylvania making progress toward goal of new voter registration system in 2027",
+            "source": "Votebeat",
+            "url": "https://www.votebeat.org/pennsylvania/2026/11/30/sure-voter-registration-system-upgrade-2027-launch/",
+            "date": "2026-11-30",
+            "summary": "Pennsylvania's Department of State is inviting county election officials to test a new SURE voter registration system starting in February, aiming to deploy it before the 2028 presidential election."
+          }
+        ],
+        "WI": [
+          {
+            "title": "With a new trifecta, Wisconsin Democrats set their sights on pro-voting changes",
+            "source": "Democracy Docket",
+            "url": "https://www.democracydocket.com/news-alerts/with-a-new-trifecta-wisconsin-democrats-set-their-sights-on-pro-voting-changes/",
+            "date": "2026-11-29",
+            "summary": "With Democrats set to control Wisconsin's governorship and both legislative chambers in January, state leaders plan to pursue measures to ease voting, speed up ballot counting, and redraw the congressional map."
+          }
+        ]
+      }
     }
   ]
 }
