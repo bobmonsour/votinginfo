@@ -40175,6 +40175,201 @@
       "date": "2026-11-30",
       "time": "17:00",
       "states": {}
+    },
+    {
+      "date": "2026-12-01",
+      "time": "06:00",
+      "states": {
+        "AZ": [
+          {
+            "title": "Fontes Proposes Overhaul of Arizona Election Laws",
+            "source": "Wisevoter",
+            "url": "https://wisevoter.com/world/us/az/2026/12/01/fontes-proposes-arizona-election-law-overhaul",
+            "date": "2026-12-01",
+            "summary": "Arizona Secretary of State Adrian Fontes proposed repealing the 2016 ballot-collection felony, allowing same-day voter registration, and mailing ballots automatically to all registered voters; the Legislature will take up the proposals in January 2027."
+          }
+        ],
+        "AR": [
+          {
+            "title": "Early voting opens statewide for Arkansas December 1 runoff elections",
+            "source": "KATV",
+            "url": "https://katv.com/news/local/early-voting-opens-statewide-for-arkansas-december-1-runoff-elections",
+            "date": "2026-11-24",
+            "summary": "Early voting began across Arkansas ahead of December 1 runoffs in local mayoral and city council races."
+          }
+        ],
+        "CT": [
+          {
+            "title": "Commission Opens Four Double-Voting Investigations",
+            "source": "Wisevoter",
+            "url": "https://wisevoter.com/world/us/ct/2026/11/26/connecticut-double-voting-investigations-four-cases",
+            "date": "2026-11-26",
+            "summary": "Connecticut's State Elections Enforcement Commission opened four investigations into double voting after the November election, raising questions about whether poll-worker checks catch voters who already received a ballot."
+          }
+        ],
+        "DE": [
+          {
+            "title": "Delaware Explained: Which state constitutional amendments could pass next year?",
+            "source": "Spotlight Delaware",
+            "url": "https://spotlightdelaware.org/2026/11/25/delaware-explained-which-state-constitutional-amendments-could-pass-next-year",
+            "date": "2026-11-25",
+            "summary": "Eight proposed amendments to Delaware's constitution are advancing with the General Assembly's new Democratic supermajority, four concerning voting rights including early voting, no-excuse absentee voting, and felony voting-rights restoration."
+          }
+        ],
+        "ID": [
+          {
+            "title": "Two-thirds of Idaho voters turned out for 2026 general election, final results show",
+            "source": "East Idaho News",
+            "url": "https://www.eastidahonews.com/2026/11/two-thirds-of-idaho-voters-turned-out-for-2026-general-election-final-results-show/",
+            "date": "2026-11-25",
+            "summary": "About two-thirds of Idaho's registered voters cast ballots in the 2026 midterm, the largest midterm turnout in recent history, after audits found counting errors in several counties."
+          }
+        ],
+        "IN": [
+          {
+            "title": "Libertarian Party Keeps Indiana Ballot Access",
+            "source": "Wisevoter",
+            "url": "https://wisevoter.com/world/us/in/2026/11/25/indiana-libertarian-lincoln-party-ballot-access",
+            "date": "2026-11-25",
+            "summary": "Indiana's Libertarian and Lincoln parties retained ballot access after the 2026 midterms when their candidates cleared the 2% vote threshold required to keep access for the next election."
+          }
+        ],
+        "IA": [
+          {
+            "title": "Why some Iowa voters will elect a state senator who will serve for just a few weeks",
+            "source": "KCCI",
+            "url": "https://kcci.com/article/why-some-iowa-voters-will-elect-a-state-senator-who-will-serve-for-just-a-few-weeks/74570533",
+            "date": "2026-11-30",
+            "summary": "Gov. Kim Reynolds scheduled a December 15 special election to fill Iowa's vacant Senate District 11 seat for the few weeks remaining before the November general-election winner takes office in January."
+          }
+        ],
+        "LA": [
+          {
+            "title": "Early voting for Louisiana congressional runoffs resumes today, continues through Saturday",
+            "source": "Louisiana Radio Network",
+            "url": "https://louisianaradionetwork.com/2026/11/30/49088/",
+            "date": "2026-11-30",
+            "summary": "Early voting resumed for Louisiana's December 12 congressional runoffs in Districts 5 and 6, with turnout expected well below the November primary."
+          }
+        ],
+        "MD": [
+          {
+            "title": "Election audit: Maryland election process closer to completion as Montgomery County ballots undergo final review",
+            "source": "Montgomery Community Media",
+            "url": "https://www.mymcmedia.org/election-audit-maryland-election-process-closer-to-completion-as-montgomery-county-ballots-undergoe-final-review/",
+            "date": "2026-11-30",
+            "summary": "Montgomery County election officials completed a risk-limiting audit of a random sample of paper ballots as Maryland works toward finishing certification of the 2026 general election."
+          }
+        ],
+        "MA": [
+          {
+            "title": "Massachusetts Voters Pass Five Ballot Questions",
+            "source": "Wisevoter",
+            "url": "https://wisevoter.com/world/us/ma/2026/11/29/massachusetts-voters-pass-five-ballot-questions",
+            "date": "2026-11-29",
+            "summary": "Massachusetts voters approved five of nine statewide ballot questions, including one allowing Election Day voter registration, and rejected a change to the state's automatic taxpayer rebate formula."
+          }
+        ],
+        "MN": [
+          {
+            "title": "Ballot-by-ballot recount in Minnesota's 1st Congressional District began Monday",
+            "source": "MPR News",
+            "url": "https://www.mprnews.org/story/2026/11/30/recount-in-race-between-gop-rep-brad-finstad-and-democrat-jake-johnson-in-cd1",
+            "date": "2026-11-30",
+            "summary": "Election officials began a hand recount of more than 325,000 ballots after Republican Rep. Brad Finstad requested a recount of his 324-vote loss to Democrat Jake Johnson in Minnesota's 1st Congressional District."
+          }
+        ],
+        "NE": [
+          {
+            "title": "Nebraska board certifies election results despite objection from state auditor",
+            "source": "KETV",
+            "url": "https://www.ketv.com/article/nebraska-election-results-certified-auditor-objection/74566943",
+            "date": "2026-11-30",
+            "summary": "Nebraska's canvassing board certified the 2026 general election in a 4-1 vote over the state auditor's objection, which centered on vote-counting concerns in Cedar County."
+          }
+        ],
+        "NM": [
+          {
+            "title": "New Mexico certifies 2026 election results; statewide turnout falls below 50%",
+            "source": "Organ Mountain News",
+            "url": "https://www.organmountainnews.com/new-mexico-2026-election-certified-voter-turnout/",
+            "date": "2026-11-25",
+            "summary": "New Mexico's State Canvassing Board certified the 2026 general election on November 24, with turnout at 49.78% and no races close enough to trigger automatic recounts."
+          }
+        ],
+        "NC": [
+          {
+            "title": "NC Elections Board Hires Two Former Sheriff's Investigators",
+            "source": "Wisevoter",
+            "url": "https://wisevoter.com/world/us/nc/2026/11/30/nc-elections-board-hires-former-sheriffs-investigators",
+            "date": "2026-11-30",
+            "summary": "North Carolina's State Board of Elections hired two former sheriff's office investigators to strengthen election enforcement, as federal prosecutors have charged 30 people in the state this year with illegal voting."
+          }
+        ],
+        "PA": [
+          {
+            "title": "James Bond, Peter Griffin, and a ham sandwich all got votes in Pennsylvania's 2026 elections",
+            "source": "Votebeat",
+            "url": "https://www.votebeat.org/pennsylvania/2026/12/01/write-in-votes-workload-election-officials",
+            "date": "2026-12-01",
+            "summary": "Joke write-in votes for fictional characters appeared in Pennsylvania's 2026 elections, adding workload for election officials who must sort through them since the state doesn't require write-in candidates to register in advance."
+          }
+        ],
+        "RI": [
+          {
+            "title": "Rhode Island Rejects Two Statewide Bond Measures",
+            "source": "Wisevoter",
+            "url": "https://wisevoter.com/world/us/ri/2026/11/30/rhode-island-rejects-two-statewide-bond-measures",
+            "date": "2026-11-30",
+            "summary": "Rhode Island voters approved three of five statewide bond measures totaling $450 million, rejecting proposals for economic development and a cultural history center."
+          }
+        ],
+        "SD": [
+          {
+            "title": "Most South Dakotans who switched parties before the July runoff are still registered as Republicans",
+            "source": "KOTA TV",
+            "url": "https://www.kotatv.com/2026/12/01/most-south-dakotans-who-switched-parties-before-july-runoff-are-still-registered-republicans/",
+            "date": "2026-12-01",
+            "summary": "About 90% of roughly 6,000 South Dakota voters who switched registration to Republican ahead of a July gubernatorial runoff remain registered Republicans months later, per a voter-data analysis."
+          }
+        ],
+        "TX": [
+          {
+            "title": "Recount of close statehouse race in Collin County underway",
+            "source": "Houston Public Media",
+            "url": "https://houstonpublicmedia.org/articles/news/politics/election-2026/2026/11/30/568068/recount-of-close-statehouse-race-in-collin-county-underway/",
+            "date": "2026-11-30",
+            "summary": "A recount began in the Texas House District 61 race in Collin County, which was decided by just seven votes, and could take about two weeks."
+          }
+        ],
+        "WV": [
+          {
+            "title": "Kanawha County Commission certifies 2026 election results",
+            "source": "WSAZ",
+            "url": "https://www.wsaz.com/2026/11/16/kanawha-county-commission-certifies-2026-election-results/",
+            "date": "2026-11-16",
+            "summary": "Kanawha County's commission finalized its 2026 general election tallies, and no candidates requested a recount."
+          }
+        ],
+        "WI": [
+          {
+            "title": "Wisconsin Election Results Officially Certified",
+            "source": "Seehafer News",
+            "url": "https://www.seehafernews.com/2026/12/01/wisconsin-election-results-officially-certified/",
+            "date": "2026-12-01",
+            "summary": "Wisconsin's elections commission certified the November general election results a day ahead of the state deadline, finding no errors that would have changed any race's outcome."
+          }
+        ],
+        "WY": [
+          {
+            "title": "Wyoming certifies the general election as officials look to boost turnout",
+            "source": "Wyoming Public Media",
+            "url": "https://www.wyomingpublicmedia.org/politics-government/2026-11-10/wyoming-certifies-the-general-election-as-officials-look-to-boost-turnout",
+            "date": "2026-11-10",
+            "summary": "Wyoming's State Canvassing Board unanimously certified the 2026 general election, which drew the second-lowest voting-age turnout since 1978."
+          }
+        ]
+      }
     }
   ]
 }
