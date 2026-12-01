@@ -1,20 +1,4 @@
 {
   "date": "2026-11-30",
-  "items": [
-    {
-      "text": "Alaska's incoming Democratic governor revives election bill his predecessor vetoed",
-      "url": "https://www.democracydocket.com/news-alerts/alaskas-new-democratic-governor-reignites-push-for-election-improvements-outgoing-republican-vetoed/",
-      "abbr": "AK"
-    },
-    {
-      "text": "Wisconsin Democrats plan pro-voting push after winning full control of state government",
-      "url": "https://www.democracydocket.com/news-alerts/with-a-new-trifecta-wisconsin-democrats-set-their-sights-on-pro-voting-changes/",
-      "abbr": "WI"
-    },
-    {
-      "text": "Pennsylvania counties to test new statewide voter registration system ahead of 2028",
-      "url": "https://www.votebeat.org/pennsylvania/2026/11/30/sure-voter-registration-system-upgrade-2027-launch/",
-      "abbr": "PA"
-    }
-  ]
+  "items": []
 }
