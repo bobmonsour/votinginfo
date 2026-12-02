@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "items": [
     {
-      "text": "Ohio county finds uncounted ballots, flipping a certified state House race",
-      "url": "https://www.democracydocket.com/news-alerts/ohio-county-discovers-uncounted-ballots-changing-state-house-race-results-after-certification/",
-      "abbr": "OH"
+      "text": "Watchdog alleges Trump-appointed NY prosecutor pursuing voter fraud cases registered illegally himself",
+      "url": "https://www.democracydocket.com/news-alerts/a-trump-appointee-claimed-voter-fraud-is-rampant-he-also-illegally-registered-to-vote-a-watchdog-alleges/",
+      "abbr": "NY"
     },
     {
-      "text": "Georgia Republicans sue to challenge two certified state House results",
-      "url": "https://www.democracydocket.com/news-alerts/georgia-republicans-lost-the-state-house-in-the-midterms-now-theyre-trying-to-win-it-back-by-challenging-results/",
-      "abbr": "GA"
+      "text": "Voting rights group sues DOJ for records on North Carolina's top election-fraud prosecutor",
+      "url": "https://www.democracydocket.com/news-alerts/voting-rights-group-sues-doj-for-records-on-prosecutor-leading-trumps-election-denial-probes/",
+      "abbr": "NC"
     },
     {
-      "text": "Mississippi governor calls special session to redraw Supreme Court districts",
-      "url": "https://www.democracydocket.com/news-alerts/mississippi-governor-targets-state-supreme-court-for-redistricting-in-special-session/",
-      "abbr": "MS"
+      "text": "Trump taps Louie Gohmert, a 2020 election-overturn litigant, for top Texas U.S. attorney post",
+      "url": "https://www.democracydocket.com/news-alerts/trump-nominates-louie-gohmert-who-attempted-to-overturn-2020-election-for-top-texas-u-s-attorney/",
+      "abbr": "TX"
     }
   ]
 }

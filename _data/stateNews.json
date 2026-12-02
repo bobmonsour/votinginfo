@@ -40403,6 +40403,39 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-02",
+      "time": "06:00",
+      "states": {
+        "NY": [
+          {
+            "title": "A Trump appointee claimed voter fraud is 'rampant.' He also illegally registered to vote, a watchdog alleges",
+            "source": "Democracy Docket",
+            "url": "https://www.democracydocket.com/news-alerts/a-trump-appointee-claimed-voter-fraud-is-rampant-he-also-illegally-registered-to-vote-a-watchdog-alleges/",
+            "date": "2026-12-01",
+            "summary": "A watchdog group alleges John Sarcone, the acting U.S. attorney for northern New York who is prosecuting noncitizen voter fraud cases, illegally registered to vote at a vacant Albany building where he didn't live."
+          }
+        ],
+        "NC": [
+          {
+            "title": "Voting rights group sues DOJ for records on prosecutor leading Trump's election denial probes",
+            "source": "Democracy Docket",
+            "url": "https://www.democracydocket.com/news-alerts/voting-rights-group-sues-doj-for-records-on-prosecutor-leading-trumps-election-denial-probes/",
+            "date": "2026-12-01",
+            "summary": "The Southern Coalition for Social Justice sued the Justice Department for records on Dan Bishop, the North Carolina U.S. attorney leading federal election fraud probes, including his communications with the state's elections board."
+          }
+        ],
+        "TX": [
+          {
+            "title": "Trump nominates Louie Gohmert, who attempted to overturn 2020 election, for top Texas U.S. attorney",
+            "source": "Democracy Docket",
+            "url": "https://www.democracydocket.com/news-alerts/trump-nominates-louie-gohmert-who-attempted-to-overturn-2020-election-for-top-texas-u-s-attorney/",
+            "date": "2026-12-01",
+            "summary": "President Trump nominated former Rep. Louie Gohmert, who sought to overturn the 2020 election results, to lead the U.S. Attorney's Office for the Eastern District of Texas."
+          }
+        ]
+      }
     }
   ]
 }
