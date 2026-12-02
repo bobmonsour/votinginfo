@@ -2,37 +2,19 @@
   "date": "2026-12-01",
   "items": [
     {
-      "text": "Arizona's Fontes proposes sweeping election law overhaul for 2027 session",
-      "url": "https://wisevoter.com/world/us/az/2026/12/01/fontes-proposes-arizona-election-law-overhaul",
-      "abbr": "AZ"
+      "text": "Ohio county finds uncounted ballots, flipping a certified state House race",
+      "url": "https://www.democracydocket.com/news-alerts/ohio-county-discovers-uncounted-ballots-changing-state-house-race-results-after-certification/",
+      "abbr": "OH"
     },
     {
-      "text": "Minnesota hand-recounts 325,000 ballots in razor-thin 1st District race",
-      "url": "https://www.mprnews.org/story/2026/11/30/recount-in-race-between-gop-rep-brad-finstad-and-democrat-jake-johnson-in-cd1",
-      "abbr": "MN"
+      "text": "Georgia Republicans sue to challenge two certified state House results",
+      "url": "https://www.democracydocket.com/news-alerts/georgia-republicans-lost-the-state-house-in-the-midterms-now-theyre-trying-to-win-it-back-by-challenging-results/",
+      "abbr": "GA"
     },
     {
-      "text": "Texas recount underway in seven-vote Collin County statehouse race",
-      "url": "https://houstonpublicmedia.org/articles/news/politics/election-2026/2026/11/30/568068/recount-of-close-statehouse-race-in-collin-county-underway/",
-      "abbr": "TX"
-    },
-    {
-      "text": "Nebraska certifies election results over state auditor's objection",
-      "url": "https://www.ketv.com/article/nebraska-election-results-certified-auditor-objection/74566943",
-      "abbr": "NE"
-    },
-    {
-      "text": "Connecticut opens four investigations into double voting after midterms",
-      "url": "https://wisevoter.com/world/us/ct/2026/11/26/connecticut-double-voting-investigations-four-cases",
-      "abbr": "CT"
-    },
-    {
-      "text": "Delaware's new supermajority advances voting-rights constitutional amendments",
-      "url": "https://spotlightdelaware.org/2026/11/25/delaware-explained-which-state-constitutional-amendments-could-pass-next-year",
-      "abbr": "DE"
-    },
-    {
-      "text": "Wisconsin, Wyoming, and New Mexico finish certifying their 2026 general elections"
+      "text": "Mississippi governor calls special session to redraw Supreme Court districts",
+      "url": "https://www.democracydocket.com/news-alerts/mississippi-governor-targets-state-supreme-court-for-redistricting-in-special-session/",
+      "abbr": "MS"
     }
   ]
 }
