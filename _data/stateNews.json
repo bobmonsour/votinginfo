@@ -40436,6 +40436,57 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-02",
+      "time": "17:00",
+      "states": {
+        "MN": [
+          {
+            "title": "Top Republican who went on racist rant has spent years falsely attacking Minnesota's elections",
+            "source": "Democracy Docket",
+            "url": "https://www.democracydocket.com/news-alerts/top-republican-who-went-on-racist-rant-has-spent-years-falsely-attacking-minnesotas-elections/",
+            "date": "2026-12-01",
+            "summary": "U.S. Rep. Tom Emmer has spent three years sending letters to Minnesota's top election official alleging insecure elections and noncitizen voting, claims state officials and voting rights groups dispute."
+          }
+        ],
+        "MS": [
+          {
+            "title": "Mississippi GOP targets sole Black Supreme Court district in new gerrymander",
+            "source": "Democracy Docket",
+            "url": "https://www.democracydocket.com/news-alerts/mississippi-gop-targets-sole-black-supreme-court-district-in-new-gerrymander/",
+            "date": "2026-12-02",
+            "summary": "The Mississippi House approved a Republican-drawn redistricting bill that critics say targets the district of Justice Leslie D. King, the state Supreme Court's only Black justice."
+          }
+        ],
+        "NH": [
+          {
+            "title": "New Hampshire's new election chief vows to help students vote after legislature boots GOP incumbent",
+            "source": "Democracy Docket",
+            "url": "https://www.democracydocket.com/news-alerts/new-hampshires-new-election-chief-vows-to-help-students-vote-after-legislature-boots-gop-incumbent/",
+            "date": "2026-12-02",
+            "summary": "Democrat Carleigh Beriont took office as New Hampshire's first woman secretary of state and pledged to remove barriers to student voting after the legislature removed Republican David Scanlan."
+          }
+        ],
+        "OH": [
+          {
+            "title": "Ohio county explains how 2,500 uncounted ballots flipped closely watched state House race",
+            "source": "Democracy Docket",
+            "url": "https://www.democracydocket.com/news-alerts/ohio-county-explains-how-2500-uncounted-ballots-flipped-closely-watched-state-house-race/",
+            "date": "2026-12-02",
+            "summary": "Lucas County election officials said a ballot configuration error left 2,567 ballots uncounted through certification, flipping the close 44th House District race to Democrat David Fournier."
+          }
+        ],
+        "WI": [
+          {
+            "title": "Wisconsin gerrymander foes ask top state court to delay congressional map decision",
+            "source": "Democracy Docket",
+            "url": "https://www.democracydocket.com/news-alerts/wisconsin-gerrymander-foes-ask-top-state-court-to-delay-congressional-map-decision/",
+            "date": "2026-12-02",
+            "summary": "Voters challenging Wisconsin's Republican-drawn congressional map asked the state Supreme Court to pause its pending ruling, arguing newly empowered Democrats should get the chance to redraw districts."
+          }
+        ]
+      }
     }
   ]
 }

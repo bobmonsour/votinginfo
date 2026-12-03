@@ -2,19 +2,29 @@
   "date": "2026-12-02",
   "items": [
     {
-      "text": "Watchdog alleges Trump-appointed NY prosecutor pursuing voter fraud cases registered illegally himself",
-      "url": "https://www.democracydocket.com/news-alerts/a-trump-appointee-claimed-voter-fraud-is-rampant-he-also-illegally-registered-to-vote-a-watchdog-alleges/",
-      "abbr": "NY"
+      "text": "Mississippi GOP redistricting bill targets state's only Black Supreme Court justice",
+      "url": "https://www.democracydocket.com/news-alerts/mississippi-gop-targets-sole-black-supreme-court-district-in-new-gerrymander/",
+      "abbr": "MS"
     },
     {
-      "text": "Voting rights group sues DOJ for records on North Carolina's top election-fraud prosecutor",
-      "url": "https://www.democracydocket.com/news-alerts/voting-rights-group-sues-doj-for-records-on-prosecutor-leading-trumps-election-denial-probes/",
-      "abbr": "NC"
+      "text": "New Hampshire's first woman secretary of state vows to help students vote",
+      "url": "https://www.democracydocket.com/news-alerts/new-hampshires-new-election-chief-vows-to-help-students-vote-after-legislature-boots-gop-incumbent/",
+      "abbr": "NH"
     },
     {
-      "text": "Trump taps Louie Gohmert, a 2020 election-overturn litigant, for top Texas U.S. attorney post",
-      "url": "https://www.democracydocket.com/news-alerts/trump-nominates-louie-gohmert-who-attempted-to-overturn-2020-election-for-top-texas-u-s-attorney/",
-      "abbr": "TX"
+      "text": "Ohio county's ballot error flips a close state House race after certification",
+      "url": "https://www.democracydocket.com/news-alerts/ohio-county-explains-how-2500-uncounted-ballots-flipped-closely-watched-state-house-race/",
+      "abbr": "OH"
+    },
+    {
+      "text": "Wisconsin map challengers ask top court to delay ruling as Democrats gain power",
+      "url": "https://www.democracydocket.com/news-alerts/wisconsin-gerrymander-foes-ask-top-state-court-to-delay-congressional-map-decision/",
+      "abbr": "WI"
+    },
+    {
+      "text": "Minnesota GOP congressman's years of unfounded election-fraud claims draw scrutiny",
+      "url": "https://www.democracydocket.com/news-alerts/top-republican-who-went-on-racist-rant-has-spent-years-falsely-attacking-minnesotas-elections/",
+      "abbr": "MN"
     }
   ]
 }
