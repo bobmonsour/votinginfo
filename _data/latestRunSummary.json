@@ -1,30 +1,10 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "items": [
     {
-      "text": "Mississippi GOP redistricting bill targets state's only Black Supreme Court justice",
-      "url": "https://www.democracydocket.com/news-alerts/mississippi-gop-targets-sole-black-supreme-court-district-in-new-gerrymander/",
-      "abbr": "MS"
-    },
-    {
-      "text": "New Hampshire's first woman secretary of state vows to help students vote",
-      "url": "https://www.democracydocket.com/news-alerts/new-hampshires-new-election-chief-vows-to-help-students-vote-after-legislature-boots-gop-incumbent/",
-      "abbr": "NH"
-    },
-    {
-      "text": "Ohio county's ballot error flips a close state House race after certification",
-      "url": "https://www.democracydocket.com/news-alerts/ohio-county-explains-how-2500-uncounted-ballots-flipped-closely-watched-state-house-race/",
-      "abbr": "OH"
-    },
-    {
-      "text": "Wisconsin map challengers ask top court to delay ruling as Democrats gain power",
-      "url": "https://www.democracydocket.com/news-alerts/wisconsin-gerrymander-foes-ask-top-state-court-to-delay-congressional-map-decision/",
-      "abbr": "WI"
-    },
-    {
-      "text": "Minnesota GOP congressman's years of unfounded election-fraud claims draw scrutiny",
-      "url": "https://www.democracydocket.com/news-alerts/top-republican-who-went-on-racist-rant-has-spent-years-falsely-attacking-minnesotas-elections/",
-      "abbr": "MN"
+      "text": "Colorado certifies November election results with nearly 2.74 million ballots cast",
+      "url": "https://www.kunc.org/news/2026-11-30/colorado-certifies-november-election-results-nearly-2-74-million-ballots-cast",
+      "abbr": "CO"
     }
   ]
 }

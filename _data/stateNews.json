@@ -40487,6 +40487,21 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-03",
+      "time": "06:00",
+      "states": {
+        "CO": [
+          {
+            "title": "Colorado certifies November election results; nearly 2.74 million ballots cast",
+            "source": "KUNC",
+            "url": "https://www.kunc.org/news/2026-11-30/colorado-certifies-november-election-results-nearly-2-74-million-ballots-cast",
+            "date": "2026-11-30",
+            "summary": "Secretary of State Jena Griswold certified Colorado's Nov. 3 general election results after a bipartisan audit, with statewide turnout at 66.68% and about 2.74 million ballots cast, roughly 95% by mail."
+          }
+        ]
+      }
     }
   ]
 }
