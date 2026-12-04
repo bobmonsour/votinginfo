@@ -40507,6 +40507,48 @@
       "date": "2026-12-03",
       "time": "17:00",
       "states": {}
+    },
+    {
+      "date": "2026-12-04",
+      "time": "06:00",
+      "states": {
+        "AR": [
+          {
+            "title": "Early voting for runoff elections in Pulaski County, elsewhere in Arkansas nears end",
+            "source": "Arkansas Democrat-Gazette",
+            "url": "https://www.arkansasonline.com/news/2026/nov/28/early-voting-runoff-elections-in-pulaski-county/",
+            "date": "2026-11-28",
+            "summary": "Early voting wrapped up ahead of Arkansas's Dec. 1 municipal runoff elections, including the Jacksonville mayoral race and several city council contests in Pulaski County and beyond."
+          }
+        ],
+        "GA": [
+          {
+            "title": "Republican lawmaker prevails in runoff, expanding GOP bulwark against House Dem majority",
+            "source": "Georgia Public Broadcasting",
+            "url": "https://www.gpb.org/news/2026/12/02/republican-lawmaker-prevails-in-runoff-expanding-gop-bulwark-against-house-dem",
+            "date": "2026-12-02",
+            "summary": "Republican Mike Cheokas won the Georgia House District 151 runoff, narrowing Democrats' new state House majority to 92-88 amid pending court challenges to two other races."
+          }
+        ],
+        "MN": [
+          {
+            "title": "Jake Johnson gives Democrats 260th U.S. House seat with win over GOP's Brad Finstad",
+            "source": "MPR News",
+            "url": "https://www.mprnews.org/story/2026/12/03/jake-johnson-gives-democrats-260th-us-house-seat-with-win-over-gop-brad-finstad",
+            "date": "2026-12-03",
+            "summary": "A hand recount confirmed Democrat Jake Johnson's narrow win over Republican Rep. Brad Finstad in Minnesota's 1st Congressional District, with the state canvassing board set to certify results after reviewing challenged ballots."
+          }
+        ],
+        "NY": [
+          {
+            "title": "Ashby concedes in race for 43rd New York State Senate District",
+            "source": "WAMC",
+            "url": "https://www.wamc.org/news/2026-12-02/ashby-concedes-in-race-for-43rd-new-york-state-senate-district",
+            "date": "2026-12-02",
+            "summary": "Republican incumbent Jake Ashby conceded to Democrat Devin Lander after a manual recount required under New York's sub-0.5% margin law, settling the last unresolved state Senate race and giving Democrats a 48-15 majority."
+          }
+        ]
+      }
     }
   ]
 }

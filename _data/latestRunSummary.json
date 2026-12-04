@@ -1,4 +1,25 @@
 {
-  "date": "2026-12-03",
-  "items": []
+  "date": "2026-12-04",
+  "items": [
+    {
+      "text": "Georgia Republican wins House runoff, narrowing Democrats' new majority to 92-88",
+      "url": "https://www.gpb.org/news/2026/12/02/republican-lawmaker-prevails-in-runoff-expanding-gop-bulwark-against-house-dem",
+      "abbr": "GA"
+    },
+    {
+      "text": "Minnesota recount confirms Jake Johnson's win, giving Democrats a 260th U.S. House seat",
+      "url": "https://www.mprnews.org/story/2026/12/03/jake-johnson-gives-democrats-260th-us-house-seat-with-win-over-gop-brad-finstad",
+      "abbr": "MN"
+    },
+    {
+      "text": "New York's last unresolved Senate race settled as Ashby concedes to Lander after recount",
+      "url": "https://www.wamc.org/news/2026-12-02/ashby-concedes-in-race-for-43rd-new-york-state-senate-district",
+      "abbr": "NY"
+    },
+    {
+      "text": "Arkansas cities head into December 1 municipal runoffs after record early voting turnout",
+      "url": "https://www.arkansasonline.com/news/2026/nov/28/early-voting-runoff-elections-in-pulaski-county/",
+      "abbr": "AR"
+    }
+  ]
 }
