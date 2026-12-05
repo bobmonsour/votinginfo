@@ -40549,6 +40549,21 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-04",
+      "time": "17:00",
+      "states": {
+        "NE": [
+          {
+            "title": "Nebraska officials certify 2026 general election in 4-1 vote",
+            "source": "WOWT",
+            "url": "https://www.wowt.com/2026/12/01/nebraska-officials-certify-2026-general-election-4-1-vote/",
+            "date": "2026-12-01",
+            "summary": "Nebraska's Board of State Canvassers certified the 2026 general election 4-1, with State Auditor Mike Foley dissenting over unresolved concerns raised by a Cedar County voter."
+          }
+        ]
+      }
     }
   ]
 }
