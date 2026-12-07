@@ -40564,6 +40564,30 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-07",
+      "time": "06:00",
+      "states": {
+        "DC": [
+          {
+            "title": "DCBOE Publishes Results of the Manual Audit for the November 3, 2026 General Election",
+            "source": "DC Board of Elections",
+            "url": "https://dcboe.org/getContentAsset/0f003194-4763-4f0a-b867-590a1238dab3/5ebbd046-860b-4ee1-81c8-43d0e3bc446e/GE2026_Audit-Results_NewsRelease_11232026.pdf?language=en",
+            "date": "2026-11-23",
+            "summary": "The DC Board of Elections completed its public manual audit of the November 3, 2026 general election, hand-counting ballots in selected contests and precincts ahead of certification."
+          }
+        ],
+        "IA": [
+          {
+            "title": "Pate asks Iowa lawmakers to update early voting system",
+            "source": "WOWT",
+            "url": "https://www.wowt.com/2026/12/01/pate-asks-iowa-lawmakers-update-early-voting-system/",
+            "date": "2026-12-01",
+            "summary": "Iowa Secretary of State Paul Pate asked lawmakers to modernize the state's election system after record early in-person turnout strained county offices, proposing earlier ballot mailing and a longer voting window."
+          }
+        ]
+      }
     }
   ]
 }

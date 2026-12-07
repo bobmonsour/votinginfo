@@ -1,10 +1,15 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-07",
   "items": [
     {
-      "text": "Nebraska's Board of State Canvassers certifies 2026 election in 4-1 vote",
-      "url": "https://www.wowt.com/2026/12/01/nebraska-officials-certify-2026-general-election-4-1-vote/",
-      "abbr": "NE"
+      "text": "DC election board completes manual audit of November general election",
+      "url": "https://dcboe.org/getContentAsset/0f003194-4763-4f0a-b867-590a1238dab3/5ebbd046-860b-4ee1-81c8-43d0e3bc446e/GE2026_Audit-Results_NewsRelease_11232026.pdf?language=en",
+      "abbr": "DC"
+    },
+    {
+      "text": "Iowa's Pate asks lawmakers to modernize early voting after record turnout",
+      "url": "https://www.wowt.com/2026/12/01/pate-asks-iowa-lawmakers-update-early-voting-system/",
+      "abbr": "IA"
     }
   ]
 }
