@@ -40612,6 +40612,39 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-08",
+      "time": "06:00",
+      "states": {
+        "MS": [
+          {
+            "title": "Sen. Wiggins discusses Supreme Court redistricting and future changes",
+            "source": "WLOX",
+            "url": "https://www.wlox.com/2026/12/06/sen-wiggins-discusses-supreme-court-redistricting-future-changes/",
+            "date": "2026-12-06",
+            "summary": "State Sen. Brice Wiggins defended the new Mississippi Supreme Court district maps passed in a special session and said further changes to legislative district lines are possible before the 2027 elections."
+          }
+        ],
+        "OH": [
+          {
+            "title": "Election board in Ohio county with missing votes certifies updated results in state legislative race",
+            "source": "Associated Press",
+            "url": "https://www.ajc.com/news/2026/12/election-board-in-ohio-county-with-missing-votes-certifies-updated-results-in-state-legislative-race/",
+            "date": "2026-12-05",
+            "summary": "Lucas County's election board certified updated results in the Ohio House District 44 race after more than 2,500 omitted early-voting ballots were restored, confirming Democrat David Fournier's win as the Secretary of State certified results pending ongoing audits."
+          }
+        ],
+        "VA": [
+          {
+            "title": "Virginia Board of Elections certifies 2026 Midterm Election results",
+            "source": "WWBT (NBC12)",
+            "url": "https://www.12onyourside.com/2026/12/07/virginia-board-elections-certifies-2026-midterm-election-results/",
+            "date": "2026-12-07",
+            "summary": "Virginia's State Board of Elections certified the 2026 midterm election results, approving outcomes for a U.S. Senate race, all 11 U.S. House races, and three constitutional amendments after officials reported a smoothly run election."
+          }
+        ]
+      }
     }
   ]
 }
