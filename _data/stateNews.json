@@ -40588,6 +40588,30 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-07",
+      "time": "17:00",
+      "states": {
+        "OH": [
+          {
+            "title": "Lucas County ballots left out of certified totals appear to change House District 44 winner",
+            "source": "Cleveland 19 News",
+            "url": "https://www.cleveland19.com/2026/12/04/lucas-county-ballots-left-out-certified-totals-appear-change-house-district-44-winner/",
+            "date": "2026-12-04",
+            "summary": "Lucas County election officials found more than 2,500 early-voting ballots left out of their certified totals, which appear to flip the Ohio House District 44 race to Democrat David Fournier; the Secretary of State's office is investigating."
+          }
+        ],
+        "WA": [
+          {
+            "title": "Washington certifies election results as court weighs blocking I-638 school sports law",
+            "source": "MyNorthwest",
+            "url": "https://mynorthwest.com/?p=4307739",
+            "date": "2026-12-03",
+            "summary": "Gov. Bob Ferguson certified Washington's 2026 midterm results, covering three statewide initiatives, all 10 congressional races, and five state Supreme Court races, as a court separately weighs blocking a voter-approved school sports measure."
+          }
+        ]
+      }
     }
   ]
 }
