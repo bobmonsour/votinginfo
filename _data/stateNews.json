@@ -40650,6 +40650,46 @@
       "date": "2026-12-08",
       "time": "17:00",
       "states": {}
+    },
+    {
+      "date": "2026-12-09",
+      "time": "06:00",
+      "states": {
+        "CO": [
+          {
+            "title": "Local Colorado officials won't certify midterms, showing denialism's hold on GOP",
+            "source": "Democracy Docket",
+            "url": "https://democracydocket.com/news-alerts/local-colorado-officials-wont-certify-midterms-showing-denialisms-hold-on-gop/",
+            "date": "2026-12-03",
+            "summary": "Republican canvass board members in six Colorado counties (Arapahoe, Boulder, Douglas, El Paso, Gunnison, and Jefferson) refused to certify the 2026 midterm results, though majority signatures from each board meant the refusals had no effect on any outcome."
+          }
+        ],
+        "GA": [
+          {
+            "title": "State audit confirms results from Georgia general election",
+            "source": "WRDW",
+            "url": "https://www.wrdw.com/2026/12/04/state-audit-confirms-results-georgia-general-election/",
+            "date": "2026-12-04",
+            "summary": "A statewide ballot image audit of more than 4.2 million ballots from Georgia's November 3 general election confirmed the reported winner in all 1,155 contests, Secretary of State Brad Raffensperger announced."
+          }
+        ],
+        "LA": [
+          {
+            "title": "Secretary of State reports issues at Louisiana's early voting sites",
+            "source": "Louisiana Illuminator",
+            "url": "https://lailluminator.com/2026/12/05/early-voting-dec-12/",
+            "date": "2026-12-05",
+            "summary": "A network outage disconnected early voting check-in systems from the Secretary of State's office on the final day of early voting for Louisiana's December 12 runoffs, though voting machines remained unaffected and all voters in line by closing were allowed to vote."
+          },
+          {
+            "title": "Women, Republicans lead turnout for Louisiana's early voting period",
+            "source": "Louisiana Illuminator",
+            "url": "https://lailluminator.com/2026/12/07/early-vote-dec-12/",
+            "date": "2026-12-07",
+            "summary": "Nearly 180,000 Louisianans cast ballots during early voting for the December 12 congressional runoffs and special election, with women making up 57% of early voters statewide."
+          }
+        ]
+      }
     }
   ]
 }

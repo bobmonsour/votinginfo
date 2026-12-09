@@ -1,4 +1,25 @@
 {
-  "date": "2026-12-08",
-  "items": []
+  "date": "2026-12-09",
+  "items": [
+    {
+      "text": "Six Colorado counties' GOP canvass board members refuse to certify midterm results",
+      "url": "https://democracydocket.com/news-alerts/local-colorado-officials-wont-certify-midterms-showing-denialisms-hold-on-gop/",
+      "abbr": "CO"
+    },
+    {
+      "text": "Georgia's statewide ballot image audit confirms every November election outcome",
+      "url": "https://www.wrdw.com/2026/12/04/state-audit-confirms-results-georgia-general-election/",
+      "abbr": "GA"
+    },
+    {
+      "text": "Network outage disrupts check-in at Louisiana's early voting sites ahead of Dec. 12 runoffs",
+      "url": "https://lailluminator.com/2026/12/05/early-voting-dec-12/",
+      "abbr": "LA"
+    },
+    {
+      "text": "Women make up majority of early voters in Louisiana's runoff election turnout",
+      "url": "https://lailluminator.com/2026/12/07/early-vote-dec-12/",
+      "abbr": "LA"
+    }
+  ]
 }
