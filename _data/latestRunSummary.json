@@ -1,20 +1,4 @@
 {
   "date": "2026-12-08",
-  "items": [
-    {
-      "text": "Virginia certifies 2026 midterm results, including Senate and House races",
-      "url": "https://www.12onyourside.com/2026/12/07/virginia-board-elections-certifies-2026-midterm-election-results/",
-      "abbr": "VA"
-    },
-    {
-      "text": "Ohio county's recounted ballots confirm flipped House seat for Democrats",
-      "url": "https://www.ajc.com/news/2026/12/election-board-in-ohio-county-with-missing-votes-certifies-updated-results-in-state-legislative-race/",
-      "abbr": "OH"
-    },
-    {
-      "text": "Mississippi lawmaker defends new Supreme Court maps, signals more redistricting ahead",
-      "url": "https://www.wlox.com/2026/12/06/sen-wiggins-discusses-supreme-court-redistricting-future-changes/",
-      "abbr": "MS"
-    }
-  ]
+  "items": []
 }
