@@ -40714,6 +40714,39 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-10",
+      "time": "06:00",
+      "states": {
+        "MI": [
+          {
+            "title": "Federal judge limits Michigan Proposal 2 enforcement amid legal battles",
+            "source": "FOX 2 Detroit",
+            "url": "https://www.fox2detroit.com/news/federal-judge-limits-michigan-proposal-2-enforcement-amid-legal-battles",
+            "date": "2026-12-02",
+            "summary": "A federal judge temporarily barred Michigan officials from classifying the Mackinac Center as a political committee under campaign-finance ballot measure Proposal 2, siding with a First Amendment challenge; the 28-day order covers only that group."
+          }
+        ],
+        "ND": [
+          {
+            "title": "ND GOP filing federal lawsuit against state over primary election laws",
+            "source": "Valley News Live (KVLY)",
+            "url": "https://www.valleynewslive.com/2026/11/25/nd-gop-filing-federal-lawsuit-against-state-over-primary-election-laws/",
+            "date": "2026-11-25",
+            "summary": "The North Dakota Republican Party sued the state in federal court, arguing laws governing who can vote in primaries and making primaries the only nomination path violate the First Amendment, amid a rift with statewide GOP officeholders."
+          }
+        ],
+        "WI": [
+          {
+            "title": "Judge strikes down Wisconsin law barring nonresidents from collecting recall signatures",
+            "source": "Wisconsin Public Radio",
+            "url": "https://www.wpr.org/news/wisconsin-law-nonresidents-recall-signatures-struck-down",
+            "date": "2026-12-04",
+            "summary": "A federal judge ruled that Wisconsin's residency requirement for recall and nomination petition circulators, Act 126, violates the First Amendment and issued an injunction against enforcing it."
+          }
+        ]
+      }
     }
   ]
 }

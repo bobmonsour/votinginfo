@@ -1,15 +1,20 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "items": [
     {
-      "text": "Daniel Williams wins Fort Smith, Arkansas mayoral runoff by 161 votes",
-      "url": "https://talkbusiness.net/2026/12/williams-elected-fort-smith-mayor-by-161-votes/",
-      "abbr": "AR"
+      "text": "Federal judge shields Mackinac Center from Michigan's Proposal 2 political-committee rules",
+      "url": "https://www.fox2detroit.com/news/federal-judge-limits-michigan-proposal-2-enforcement-amid-legal-battles",
+      "abbr": "MI"
     },
     {
-      "text": "San Francisco certifies local results of November general election",
-      "url": "https://www.sf.gov/news-the-department-of-elections-certifies-the-local-results-of-the-november-3-2026-consolidated-general-election",
-      "abbr": "CA"
+      "text": "North Dakota GOP sues state over open primary system",
+      "url": "https://www.valleynewslive.com/2026/11/25/nd-gop-filing-federal-lawsuit-against-state-over-primary-election-laws/",
+      "abbr": "ND"
+    },
+    {
+      "text": "Wisconsin judge strikes down ban on out-of-state recall petition circulators",
+      "url": "https://www.wpr.org/news/wisconsin-law-nonresidents-recall-signatures-struck-down",
+      "abbr": "WI"
     }
   ]
 }
