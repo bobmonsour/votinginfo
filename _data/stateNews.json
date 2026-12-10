@@ -40690,6 +40690,30 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-09",
+      "time": "17:00",
+      "states": {
+        "AR": [
+          {
+            "title": "Williams elected Fort Smith mayor by 161 votes",
+            "source": "Talk Business & Politics",
+            "url": "https://talkbusiness.net/2026/12/williams-elected-fort-smith-mayor-by-161-votes/",
+            "date": "2026-12-01",
+            "summary": "Daniel Williams narrowly defeated City Director Christina Catsavis in Fort Smith's December 1 runoff, part of the general runoff elections held in 32 Arkansas counties that day."
+          }
+        ],
+        "CA": [
+          {
+            "title": "The Department of Elections Certifies the Local Results of the November 3, 2026, Consolidated General Election",
+            "source": "San Francisco Department of Elections",
+            "url": "https://www.sf.gov/news-the-department-of-elections-certifies-the-local-results-of-the-november-3-2026-consolidated-general-election",
+            "date": "2026-12-01",
+            "summary": "San Francisco's Department of Elections certified the city's local results from the November 3 general election, ahead of the California Secretary of State's statewide certification deadline of December 11."
+          }
+        ]
+      }
     }
   ]
 }
