@@ -40747,6 +40747,21 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-10",
+      "time": "17:00",
+      "states": {
+        "AZ": [
+          {
+            "title": "U.S. Supreme Court hears arguments in case challenging Arizona's documentary proof of citizenship, voter list maintenance laws",
+            "source": "Ballotpedia",
+            "url": "https://news.ballotpedia.org/2026/12/08/u-s-supreme-court-hears-arguments-in-case-challenging-arizonas-documentary-proof-of-citizenship-voter-list-maintenance-laws/",
+            "date": "2026-12-08",
+            "summary": "The U.S. Supreme Court heard arguments in Republican National Committee v. Mi Familia Vota over whether two 2022 Arizona laws requiring documentary proof of citizenship to register for federal elections and requiring officials to remove noncitizens from voter rolls violate the National Voter Registration Act."
+          }
+        ]
+      }
     }
   ]
 }
