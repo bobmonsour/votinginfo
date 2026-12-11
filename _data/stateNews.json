@@ -40762,6 +40762,30 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-11",
+      "time": "06:00",
+      "states": {
+        "LA": [
+          {
+            "title": "Louisiana Republicans look to 'put an end to the blue wave'",
+            "source": "Roll Call",
+            "url": "https://rollcall.com/2026/12/08/louisiana-runoff-elections-republican-firment-miguez",
+            "date": "2026-12-08",
+            "summary": "Republicans are working to hold onto Louisiana's 5th and 6th Congressional District seats in Saturday's Dec. 12 runoffs, the last two unresolved U.S. House races from the November midterms."
+          }
+        ],
+        "MI": [
+          {
+            "title": "Michigan Democrats are about to have control of state gov. Here's what voting rights advocates want from them.",
+            "source": "Votebeat",
+            "url": "https://www.votebeat.org/michigan/2026/12/09/ranked-choice-national-popular-vote-democratic-trifecta/",
+            "date": "2026-12-09",
+            "summary": "With Democrats set to hold Michigan's governorship and both legislative chambers starting in January, voting rights advocates are pushing for the state to join the National Popular Vote Interstate Compact, adopt ranked-choice voting, and move up its August primary."
+          }
+        ]
+      }
     }
   ]
 }

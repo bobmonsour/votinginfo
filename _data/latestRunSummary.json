@@ -1,10 +1,15 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "items": [
     {
-      "text": "Supreme Court hears arguments on Arizona's proof-of-citizenship, voter-roll laws",
-      "url": "https://news.ballotpedia.org/2026/12/08/u-s-supreme-court-hears-arguments-in-case-challenging-arizonas-documentary-proof-of-citizenship-voter-list-maintenance-laws/",
-      "abbr": "AZ"
+      "text": "Louisiana Republicans fight to hold two House seats in Saturday's runoffs",
+      "url": "https://rollcall.com/2026/12/08/louisiana-runoff-elections-republican-firment-miguez",
+      "abbr": "LA"
+    },
+    {
+      "text": "Michigan voting rights advocates push incoming Democratic trifecta on ranked-choice voting",
+      "url": "https://www.votebeat.org/michigan/2026/12/09/ranked-choice-national-popular-vote-democratic-trifecta/",
+      "abbr": "MI"
     }
   ]
 }
