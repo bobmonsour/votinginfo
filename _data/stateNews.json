@@ -40786,6 +40786,21 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-11",
+      "time": "17:00",
+      "states": {
+        "WA": [
+          {
+            "title": "Curtain comes down on Washington's historic midterm election",
+            "source": "Washington State Standard",
+            "url": "https://washingtonstatestandard.com/2026/12/04/curtain-comes-down-on-washingtons-historic-midterm-election/",
+            "date": "2026-12-04",
+            "summary": "Washington's 2026 midterm wrap-up shows Democrats winning a state House supermajority and voters filling five of the nine state Supreme Court seats, a rare occurrence, with officials urging drop-box returns over mail for future elections."
+          }
+        ]
+      }
     }
   ]
 }
