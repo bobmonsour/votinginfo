@@ -1,0 +1,18 @@
+---js
+{
+	permalink: "/sitemap.xml",
+	eleventyExcludeFromCollections: true
+}
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{%- for item in collections.all | sort(false, false, "url") %}
+{%- set lastmod = stateNews.runs | sitemapLastmod(item.url, item.data.state) %}
+	<url>
+		<loc>https://usvoting.info{{ item.url }}</loc>
+		{%- if lastmod %}
+		<lastmod>{{ lastmod }}</lastmod>
+		{%- endif %}
+	</url>
+{%- endfor %}
+</urlset>

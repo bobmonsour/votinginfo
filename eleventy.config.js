@@ -250,6 +250,25 @@ export default function (eleventyConfig) {
 		return latest ? latest.time || "" : "";
 	});
 
+	// Last-modified date for a sitemap entry, or "" when there is no reliable
+	// source. Derived from the data because file dates reset on every CI clone.
+	// `state` is set only on the paginated per-state pages.
+	const RUN_DATED_PAGES = new Set(["/", "/all-news/", "/news-sources/"]);
+
+	eleventyConfig.addFilter("sitemapLastmod", (runs, url, state) => {
+		let latest = "";
+		if (state || RUN_DATED_PAGES.has(url)) {
+			for (const run of runs || []) {
+				if (state && !run.states?.[state.abbreviation]?.length) continue;
+				if (run.date > latest) latest = run.date;
+			}
+		}
+		// State news pages show only news; state pages also show the requirements.
+		const showsRequirements = state && !url.endsWith("/all-news/");
+		if (showsRequirements && state.lastVerified > latest) latest = state.lastVerified;
+		return latest;
+	});
+
 	return {
 		dir: {
 			input: "content",
