@@ -1,10 +1,20 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-14",
   "items": [
     {
-      "text": "Washington certifies midterms, Democrats claim state House supermajority",
-      "url": "https://washingtonstatestandard.com/2026/12/04/curtain-comes-down-on-washingtons-historic-midterm-election/",
-      "abbr": "WA"
+      "text": "Georgia voters report high satisfaction with 2026 election administration",
+      "url": "https://www.wrdw.com/2026/12/09/survey-finds-georgia-voters-overwhelmingly-satisfied-with-2026-election/",
+      "abbr": "GA"
+    },
+    {
+      "text": "Louisiana heads to runoff for final 6th Congressional District seat",
+      "url": "https://www.wafb.com/2026/12/11/runoff-election-saturday-includes-louisianas-6th-congressional-district-2-mayoral-races/",
+      "abbr": "LA"
+    },
+    {
+      "text": "Oregon certifies midterm with record turnout of over two million voters",
+      "url": "https://www.kptv.com/2026/12/11/oregon-saw-record-turnout-midterm-election-officials-confirm/",
+      "abbr": "OR"
     }
   ]
 }

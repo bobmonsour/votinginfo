@@ -40801,6 +40801,39 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-14",
+      "time": "06:00",
+      "states": {
+        "GA": [
+          {
+            "title": "Survey finds Georgia voters overwhelmingly satisfied with 2026 election",
+            "source": "WRDW",
+            "url": "https://www.wrdw.com/2026/12/09/survey-finds-georgia-voters-overwhelmingly-satisfied-with-2026-election/",
+            "date": "2026-12-09",
+            "summary": "A University of Georgia survey of registered voters who cast ballots in November found overwhelmingly positive experiences, with high marks for election workers, wait times, and trust in the vote count."
+          }
+        ],
+        "LA": [
+          {
+            "title": "Runoff election Saturday includes Louisiana's 6th Congressional District, 2 mayoral races",
+            "source": "WAFB",
+            "url": "https://www.wafb.com/2026/12/11/runoff-election-saturday-includes-louisianas-6th-congressional-district-2-mayoral-races/",
+            "date": "2026-12-11",
+            "summary": "Louisiana's December 12 runoff decides the 6th Congressional District race between state Sen. Blake Miguez and Chauna Banks, plus mayoral runoffs in Central and Denham Springs."
+          }
+        ],
+        "OR": [
+          {
+            "title": "Oregon saw record turnout for midterm election, officials confirm",
+            "source": "KPTV",
+            "url": "https://www.kptv.com/2026/12/11/oregon-saw-record-turnout-midterm-election-officials-confirm/",
+            "date": "2026-12-10",
+            "summary": "Oregon certified its November general election results, with Secretary of State Tobias Read reporting more than two million voters participated, the most ever for a midterm in the state."
+          }
+        ]
+      }
     }
   ]
 }
