@@ -40834,6 +40834,21 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-14",
+      "time": "17:00",
+      "states": {
+        "IL": [
+          {
+            "title": "Midterm election turnout was average in Illinois",
+            "source": "Capitol News Illinois",
+            "url": "https://capitolnewsillinois.com/news/midterm-election-turnout-was-average-in-illinois/",
+            "date": "2026-12-09",
+            "summary": "Illinois turnout for the November midterm was about 51.6% of registered voters, slightly higher than 2022 and in line with the state's typical midterm rate, with mail voting rising to roughly 24% of ballots cast."
+          }
+        ]
+      }
     }
   ]
 }
