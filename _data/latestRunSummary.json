@@ -1,10 +1,15 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "items": [
     {
-      "text": "Illinois reports average midterm turnout with mail voting share rising to 24%",
-      "url": "https://capitolnewsillinois.com/news/midterm-election-turnout-was-average-in-illinois/",
-      "abbr": "IL"
+      "text": "Republican Blake Miguez wins Louisiana's 6th District runoff, closing out 2026 U.S. House races",
+      "url": "https://www.wafb.com/2026/12/13/blake-miguez-wins-louisianas-6th-congressional-district-runoff/",
+      "abbr": "LA"
+    },
+    {
+      "text": "Precinct data shows Tennessee's GOP advantage held on redistricting despite suburban Democratic gains",
+      "url": "https://www.timesfreepress.com/news/2026/dec/13/nine-takeaways-on-tennessees-midterm-election-using-precinct-data/",
+      "abbr": "TN"
     }
   ]
 }

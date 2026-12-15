@@ -40849,6 +40849,30 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-15",
+      "time": "06:00",
+      "states": {
+        "LA": [
+          {
+            "title": "Blake Miguez wins Louisiana's 6th Congressional District runoff",
+            "source": "WAFB",
+            "url": "https://www.wafb.com/2026/12/13/blake-miguez-wins-louisianas-6th-congressional-district-runoff/",
+            "date": "2026-12-12",
+            "summary": "Republican state Sen. Blake Miguez defeated Democrat Chauna Banks in the runoff for Louisiana's redrawn 6th Congressional District, closing out the state's 2026 U.S. House races after a court-ordered redistricting fight."
+          }
+        ],
+        "TN": [
+          {
+            "title": "Nine takeaways on Tennessee's midterm election using precinct data",
+            "source": "Times Free Press",
+            "url": "https://www.timesfreepress.com/news/2026/dec/13/nine-takeaways-on-tennessees-midterm-election-using-precinct-data/",
+            "date": "2026-12-13",
+            "summary": "Precinct-level analysis found Tennessee's Republican advantage held in the 2026 midterms largely because of redistricting, even as Democratic support grew significantly in suburban counties statewide."
+          }
+        ]
+      }
     }
   ]
 }
