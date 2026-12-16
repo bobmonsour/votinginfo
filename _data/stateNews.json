@@ -40897,6 +40897,30 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-16",
+      "time": "06:00",
+      "states": {
+        "CA": [
+          {
+            "title": "California Secretary of State Shirley N. Weber, Ph.D., Has Certified the Results of the California November 3, 2026 General Election",
+            "source": "California Secretary of State",
+            "url": "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
+            "date": "2026-12-11",
+            "summary": "Secretary of State Shirley Weber certified California's November 3, 2026 general election results, reporting about 13.5 million ballots cast, roughly 58% of registered voters, with most cast by mail."
+          }
+        ],
+        "NC": [
+          {
+            "title": "New NC Board of Elections chairman chosen",
+            "source": "NC Newsline",
+            "url": "https://ncnewsline.com/2026/12/10/new-nc-board-of-elections-chairman-chosen/",
+            "date": "2026-12-10",
+            "summary": "The North Carolina State Board of Elections unanimously elected Stacy \"Four\" Eggers IV as chairman, succeeding Francis De Luca, and voted to raise individual campaign contribution limits from $6,800 to $7,200 effective January 1."
+          }
+        ]
+      }
     }
   ]
 }
