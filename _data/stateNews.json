@@ -40873,6 +40873,30 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-15",
+      "time": "17:00",
+      "states": {
+        "AR": [
+          {
+            "title": "Democrats re-elect top leaders, GOP ushers in new faces",
+            "source": "Talk Business & Politics",
+            "url": "https://talkbusiness.net/2026/12/democrats-re-elect-top-leaders-gop-ushers-in-new-faces/",
+            "date": "2026-12-08",
+            "summary": "Arkansas Democrats unanimously re-elected Marcus Jones as chair and Janine Cotton as vice chair days after gaining 11 legislative seats, while Republicans chose new state party leaders including Christian Olson as chair."
+          }
+        ],
+        "OK": [
+          {
+            "title": "Oklahoma Secretary of State ordered to review signatures of rejected State Question 836",
+            "source": "News 9",
+            "url": "https://news9.com/oklahoma-politics/oklahoma-supreme-court-sq-836-rejected-signatures-secretary-of-state",
+            "date": "2026-12-07",
+            "summary": "The Oklahoma Supreme Court ordered Secretary of State Benjamin Lepak to produce a report identifying which of the 57,841 signatures rejected for the State Question 836 open-primaries initiative were invalidated and why."
+          }
+        ]
+      }
     }
   ]
 }
