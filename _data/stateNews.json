@@ -40921,6 +40921,21 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-16",
+      "time": "17:00",
+      "states": {
+        "VT": [
+          {
+            "title": "Vermont's congressional delegation is laying plans for January",
+            "source": "WCAX",
+            "url": "https://www.wcax.com/2026/12/09/vermonts-congressional-delegation-is-laying-plans-january/",
+            "date": "2026-12-09",
+            "summary": "Rep. Becca Balint, the only member of Vermont's congressional delegation up for re-election in November, won a third term, and the delegation is now preparing for how the midterm results will shape its influence when the new Congress convenes."
+          }
+        ]
+      }
     }
   ]
 }
