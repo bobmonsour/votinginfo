@@ -40946,6 +40946,66 @@
       "date": "2026-12-17",
       "time": "17:00",
       "states": {}
+    },
+    {
+      "date": "2026-12-18",
+      "time": "06:00",
+      "states": {
+        "AL": [
+          {
+            "title": "Supreme Court throws out ruling against Alabama Republicans in voting map fight",
+            "source": "The Daily Record",
+            "url": "https://thedailyrecord.com/2026/12/16/supreme-court-overturns-alabama-republican-voting-map/",
+            "date": "2026-12-16",
+            "summary": "The U.S. Supreme Court vacated a lower court ruling that found Alabama's Republican-drawn congressional map, which cut majority-Black districts from two to one, violated federal voting and equal protection law; Justice Ketanji Brown Jackson dissented."
+          }
+        ],
+        "CT": [
+          {
+            "title": "Connecticut Republicans weigh midterm losses after state party report",
+            "source": "WFSB",
+            "url": "https://www.wfsb.com/2026/12/11/connecticut-republicans-weigh-midterm-losses-after-state-party-report/",
+            "date": "2026-12-11",
+            "summary": "Connecticut Republicans are reviewing their midterm losses after an internal party report found voters across nearly every group shifted toward Democrats, with the GOP losing 14 House seats and 8 Senate seats."
+          }
+        ],
+        "IN": [
+          {
+            "title": "Indiana Senate Republican leader Garten keeps election lead after recount, attorneys say",
+            "source": "Indianapolis Business Journal",
+            "url": "https://www.ibj.com/articles/indiana-senate-republican-leader-garten-keeps-election-lead-after-recount-attorneys-say",
+            "date": "2026-12-08",
+            "summary": "A recount in Indiana's tight Senate District 45 race confirmed Republican Senate leader Chris Garten's narrow lead over Democrat Nick Marshall, according to attorneys involved in the process."
+          }
+        ],
+        "KS": [
+          {
+            "title": "Kansas officials certify November election outcomes after close-race audits tweak totals",
+            "source": "High Plains Public Radio",
+            "url": "https://www.hppr.org/hppr-news/2026-12-02/kansas-officials-certify-november-election-outcomes-after-close-race-audits-tweak-totals",
+            "date": "2026-12-02",
+            "summary": "Kansas' State Board of Canvassers certified the November 2026 general election results, with post-election audits shifting fewer than 100 votes in the state's closest statewide contests."
+          }
+        ],
+        "OH": [
+          {
+            "title": "Ohio secretary of state demands local election board resign after missing votes in legislative race",
+            "source": "Spectrum News 1",
+            "url": "https://spectrumnews1.com/oh/columbus/news/2026/12/16/ohio-secretary-of-state-demands-local-election-board-resign-after-missing-votes",
+            "date": "2026-12-16",
+            "summary": "Secretary of State Frank LaRose ordered the Lucas County Board of Elections to resign or face removal after an investigation found preparation and communication failures left over 2,500 early-voting ballots uncounted, muddying a state House race result."
+          }
+        ],
+        "UT": [
+          {
+            "title": "85% of Utah voters stuck to one party in the 2026 midterms. Which party was most likely to switch sides down-ballot?",
+            "source": "The Salt Lake Tribune",
+            "url": "https://sltrib.com/news/2026/12/14/2026-midterm-election-data-most",
+            "date": "2026-12-14",
+            "summary": "Newly released ballot-level data from Utah's 2026 general election shows about 85% of voters cast a straight-ticket ballot, with Democratic U.S. House voters slightly more likely to split their ticket down-ballot than Republican voters."
+          }
+        ]
+      }
     }
   ]
 }
