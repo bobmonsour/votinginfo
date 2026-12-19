@@ -1,35 +1,4 @@
 {
   "date": "2026-12-18",
-  "items": [
-    {
-      "text": "Supreme Court tosses ruling that found Alabama's congressional map discriminatory",
-      "url": "https://thedailyrecord.com/2026/12/16/supreme-court-overturns-alabama-republican-voting-map/",
-      "abbr": "AL"
-    },
-    {
-      "text": "Ohio's LaRose demands Lucas County election board resign over uncounted ballots",
-      "url": "https://spectrumnews1.com/oh/columbus/news/2026/12/16/ohio-secretary-of-state-demands-local-election-board-resign-after-missing-votes",
-      "abbr": "OH"
-    },
-    {
-      "text": "Utah ballot data shows 85% of 2026 midterm voters stuck to one party",
-      "url": "https://sltrib.com/news/2026/12/14/2026-midterm-election-data-most",
-      "abbr": "UT"
-    },
-    {
-      "text": "Connecticut Republicans weigh losses after internal report finds broad Democratic shift",
-      "url": "https://www.wfsb.com/2026/12/11/connecticut-republicans-weigh-midterm-losses-after-state-party-report/",
-      "abbr": "CT"
-    },
-    {
-      "text": "Recount confirms Indiana Senate GOP leader Garten's narrow reelection win",
-      "url": "https://www.ibj.com/articles/indiana-senate-republican-leader-garten-keeps-election-lead-after-recount-attorneys-say",
-      "abbr": "IN"
-    },
-    {
-      "text": "Kansas certifies November results after close-race audits tweak vote totals",
-      "url": "https://www.hppr.org/hppr-news/2026-12-02/kansas-officials-certify-november-election-outcomes-after-close-race-audits-tweak-totals",
-      "abbr": "KS"
-    }
-  ]
+  "items": []
 }
