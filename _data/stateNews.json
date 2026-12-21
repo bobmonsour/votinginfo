@@ -41011,6 +41011,30 @@
       "date": "2026-12-18",
       "time": "17:00",
       "states": {}
+    },
+    {
+      "date": "2026-12-21",
+      "time": "06:00",
+      "states": {
+        "AR": [
+          {
+            "title": "Searcy city attorney to succeed Dismang in Arkansas Senate",
+            "source": "Arkansas Advocate",
+            "url": "https://arkansasadvocate.com/2026/12/16/searcy-city-attorney-to-succeed-dismang-in-arkansas-senate/",
+            "date": "2026-12-16",
+            "summary": "Republican Will Moore, Searcy's city attorney, won the Senate District 18 special election with more than 67% of the vote, filling the seat vacated by Jonathan Dismang."
+          }
+        ],
+        "MS": [
+          {
+            "title": "Senator-elect Scott Colom to hold inauguration celebration in Jackson",
+            "source": "WLBT",
+            "url": "https://www.wlox.com/2026/12/15/senator-elect-scott-colom-hold-inauguration-celebration-jackson/",
+            "date": "2026-12-15",
+            "summary": "Mississippi Senator-elect Scott Colom, who defeated incumbent Cindy Hyde-Smith, announced a January 16 inauguration celebration in Jackson ahead of taking office."
+          }
+        ]
+      }
     }
   ]
 }
