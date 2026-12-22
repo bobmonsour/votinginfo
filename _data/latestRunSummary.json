@@ -1,10 +1,20 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "items": [
     {
-      "text": "Mississippi lawmakers renew push for early voting, online registration after close Senate race",
-      "url": "https://votebeat.org/national/2026/12/17/mississippi-election-laws-most-restrictive-lawmakers-push-for-change/",
-      "abbr": "MS"
+      "text": "Republicans win Louisiana's final two US House runoffs of the midterms",
+      "url": "https://www.adn.com/nation-world/2026/12/13/republicans-win-2-louisiana-runoffs-the-last-us-house-contests-of-the-midterms/",
+      "abbr": "LA"
+    },
+    {
+      "text": "Pennsylvania certifies 2026 general election results after dual post-election audits",
+      "url": "https://pa.gov/agencies/dos/newsroom/secretary-certifies-2026-general-election-results-",
+      "abbr": "PA"
+    },
+    {
+      "text": "Precinct data shows Tennessee Democrats gained ground but fell short of flipping statewide seats",
+      "url": "https://tennesseelookout.com/2026/12/14/why-the-blue-tsunami-didnt-topple-tennessees-red-wall/",
+      "abbr": "TN"
     }
   ]
 }

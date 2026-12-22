@@ -41050,6 +41050,39 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-22",
+      "time": "06:00",
+      "states": {
+        "LA": [
+          {
+            "title": "Republicans win 2 Louisiana runoffs, the last US House contests of the midterms",
+            "source": "The Associated Press",
+            "url": "https://www.adn.com/nation-world/2026/12/13/republicans-win-2-louisiana-runoffs-the-last-us-house-contests-of-the-midterms/",
+            "date": "2026-12-13",
+            "summary": "Republicans Gabe Firment and Blake Miguez won Louisiana's 5th and 6th Congressional District runoffs, the last unresolved U.S. House races of the 2026 midterms, held under a redrawn map."
+          }
+        ],
+        "PA": [
+          {
+            "title": "Secretary of the Commonwealth Certifies 2026 General Election Results",
+            "source": "Pennsylvania Department of State",
+            "url": "https://pa.gov/agencies/dos/newsroom/secretary-certifies-2026-general-election-results-",
+            "date": "2026-12-08",
+            "summary": "Secretary of the Commonwealth Al Schmidt certified Pennsylvania's November 3, 2026 general election results after two rounds of post-election audits confirmed their accuracy; about 56% of registered voters cast ballots."
+          }
+        ],
+        "TN": [
+          {
+            "title": "Why the blue tsunami didn't topple Tennessee's red wall",
+            "source": "Tennessee Lookout",
+            "url": "https://tennesseelookout.com/2026/12/14/why-the-blue-tsunami-didnt-topple-tennessees-red-wall/",
+            "date": "2026-12-14",
+            "summary": "A precinct-data analysis of Tennessee's 2026 midterm results finds Democrats made gains across the state but fell well short of flipping statewide offices or denting the GOP's legislative supermajority."
+          }
+        ]
+      }
     }
   ]
 }
