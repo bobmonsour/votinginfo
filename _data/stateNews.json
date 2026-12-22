@@ -41035,6 +41035,21 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "17:00",
+      "states": {
+        "MS": [
+          {
+            "title": "Mississippi makes it hard to vote. Changing that is hard, too.",
+            "source": "Votebeat",
+            "url": "https://votebeat.org/national/2026/12/17/mississippi-election-laws-most-restrictive-lawmakers-push-for-change/",
+            "date": "2026-12-17",
+            "summary": "Mississippi's voting rules rank among the most restrictive in the country, and a close U.S. Senate race and problems with a credit-data voter-roll cleanup have renewed lawmakers' push for early voting and online registration reforms."
+          }
+        ]
+      }
     }
   ]
 }
