@@ -2,19 +2,34 @@
   "date": "2026-12-22",
   "items": [
     {
-      "text": "Republicans win Louisiana's final two US House runoffs of the midterms",
-      "url": "https://www.adn.com/nation-world/2026/12/13/republicans-win-2-louisiana-runoffs-the-last-us-house-contests-of-the-midterms/",
-      "abbr": "LA"
+      "text": "Florida's governor-elect taps Gineen Bresso as next secretary of state",
+      "url": "https://www.wpbf.com/article/donalds-nominates-gineen-bresso-secretary-of-state/74714431",
+      "abbr": "FL"
     },
     {
-      "text": "Pennsylvania certifies 2026 general election results after dual post-election audits",
-      "url": "https://pa.gov/agencies/dos/newsroom/secretary-certifies-2026-general-election-results-",
-      "abbr": "PA"
+      "text": "Minnesota and Wisconsin voter-roll fights reach federal appeals courts",
+      "url": "https://courthousenews.com/fight-over-minnesota-voter-rolls-reaches-eighth-circuit-as-trump-losses-mount/",
+      "abbr": "MN"
     },
     {
-      "text": "Precinct data shows Tennessee Democrats gained ground but fell short of flipping statewide seats",
-      "url": "https://tennesseelookout.com/2026/12/14/why-the-blue-tsunami-didnt-topple-tennessees-red-wall/",
-      "abbr": "TN"
+      "text": "Michigan lawmakers move August primary to May in lame-duck session",
+      "url": "https://michiganadvance.com/2026/12/17/state-lawmakers-approve-august-primary-change-new-cannabis-testing-lab-in-marathon-lame-duck/",
+      "abbr": "MI"
+    },
+    {
+      "text": "New Jersey judge weighs a disputed ballot in tied township race",
+      "url": "https://www.inquirer.com/politics/new-jersey/harrison-township-tie-gloucester-county-court-20261212.html",
+      "abbr": "NJ"
+    },
+    {
+      "text": "South Carolina and Maryland face new voter-roll and registration-access lawsuits",
+      "url": "https://www.postandcourier.com/politics/dnc-sues-sc-election-commission/article_4fa24376-164a-42e0-aa64-c1379a40e3c4.html",
+      "abbr": "SC"
+    },
+    {
+      "text": "Virginia and Texas lawmakers file dueling early voting and voter ID bills",
+      "url": "https://www.virginiascope.com/sen-new-craig-proposes-cutting-early-voting-period-from-45-days-to-15/",
+      "abbr": "VA"
     }
   ]
 }

@@ -41083,6 +41083,136 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-22",
+      "time": "17:00",
+      "states": {
+        "FL": [
+          {
+            "title": "Donalds nominates Gineen Bresso as Florida's secretary of state",
+            "source": "WPBF",
+            "url": "https://www.wpbf.com/article/donalds-nominates-gineen-bresso-secretary-of-state/74714431",
+            "date": "2026-12-15",
+            "summary": "Governor-elect Byron Donalds named Gineen Bresso, a White House Counsel's Office official and former RNC election-integrity lead, as Florida's next secretary of state, pending state Senate confirmation."
+          },
+          {
+            "title": "Florida fights $133K legal fee award to voting rights groups",
+            "source": "Courthouse News Service",
+            "url": "https://www.courthousenews.com/florida-fights-133k-legal-fee-award-to-voting-rights-groups",
+            "date": "2026-12-16",
+            "summary": "Florida's secretary of state asked the 11th Circuit to toss a $133,000 attorney-fee award given to voting rights groups that successfully challenged parts of the state's election law changes."
+          }
+        ],
+        "GA": [
+          {
+            "title": "Chatham elections board chooses new director",
+            "source": "The Current",
+            "url": "https://thecurrentga.org/2026/12/14/chatham-elections-board-chooses-new-director/",
+            "date": "2026-12-14",
+            "summary": "The Chatham County elections board selected deputy director Shanta Scarboro as its new elections director effective Jan. 4, following a turbulent year for the office amid uncertainty over voting equipment."
+          }
+        ],
+        "IN": [
+          {
+            "title": "Student ID debate: 7th Circuit sends state's ban on college identification for voting back to district court",
+            "source": "The Indiana Citizen",
+            "url": "https://indianacitizen.org/student-id-debate-7th-circuit-sends-states-ban-on-college-identification-for-voting-back-to-district-court/",
+            "date": "2026-12-11",
+            "summary": "A federal appeals court sent Indiana's ban on using college student IDs as voter identification back to a lower court for further review."
+          }
+        ],
+        "LA": [
+          {
+            "title": "Some Calcasieu precincts saw no voters on Election Day, clerk's office says",
+            "source": "KPLC",
+            "url": "https://www.kplctv.com/2026/12/15/some-calcasieu-precincts-saw-no-voters-election-day-clerks-office-says/",
+            "date": "2026-12-14",
+            "summary": "Several Calcasieu Parish precincts recorded no in-person voters during the Dec. 12 runoff election, though officials say turnout varied by location and full figures are still being compiled."
+          }
+        ],
+        "MD": [
+          {
+            "title": "Federal judge hears arguments alleging Maryland doesn't do enough to update its voter rolls",
+            "source": "CBS Baltimore (WJZ-TV)",
+            "url": "https://www.cbsnews.com/baltimore/news/federal-judge-republican-lawsuit-maryland-voter-rolls/",
+            "date": "2026-12-10",
+            "summary": "The RNC and Maryland Republican Party argued in federal court that the state fails to properly maintain its voter rolls; state and Democratic attorneys disputed the claim, and the judge said she will rule in writing later."
+          }
+        ],
+        "MI": [
+          {
+            "title": "State lawmakers approve August primary change, new cannabis testing lab in marathon lame-duck",
+            "source": "Michigan Advance",
+            "url": "https://michiganadvance.com/2026/12/17/state-lawmakers-approve-august-primary-change-new-cannabis-testing-lab-in-marathon-lame-duck/",
+            "date": "2026-12-17",
+            "summary": "The Michigan Legislature passed a bill moving the state's August primary to May, among more than 50 bills sent to Gov. Whitmer as the 2026 lame-duck session closed."
+          }
+        ],
+        "MN": [
+          {
+            "title": "Fight over Minnesota voter rolls reaches Eighth Circuit as Trump losses mount",
+            "source": "Courthouse News Service",
+            "url": "https://courthousenews.com/fight-over-minnesota-voter-rolls-reaches-eighth-circuit-as-trump-losses-mount/",
+            "date": "2026-12-16",
+            "summary": "Minnesota urged an Eighth Circuit panel to uphold dismissal of a Justice Department lawsuit seeking sensitive, non-public voter data for millions of the state's residents."
+          }
+        ],
+        "NJ": [
+          {
+            "title": "This South Jersey township race came down to a tie. A court battle could decide the outcome.",
+            "source": "The Philadelphia Inquirer",
+            "url": "https://www.inquirer.com/politics/new-jersey/harrison-township-tie-gloucester-county-court-20261212.html",
+            "date": "2026-12-12",
+            "summary": "A tied Harrison Township Committee race in Gloucester County triggered a court fight over a provisional ballot rejected for apparent double voting, with a judge weighing whether to count it instead of holding a January special election."
+          }
+        ],
+        "SC": [
+          {
+            "title": "Democratic National Committee sues SC Election Commission over voter registration access",
+            "source": "The Post and Courier",
+            "url": "https://www.postandcourier.com/politics/dnc-sues-sc-election-commission/article_4fa24376-164a-42e0-aa64-c1379a40e3c4.html",
+            "date": "2026-12-10",
+            "summary": "The DNC filed a federal lawsuit against the South Carolina Election Commission, arguing that disability service offices and paratransit providers should serve as voter registration sites under federal law."
+          }
+        ],
+        "TX": [
+          {
+            "title": "Bill would allow library cards, prescription labels, other documents as voter ID at polls",
+            "source": "News 4 San Antonio (WOAI)",
+            "url": "https://news4sanantonio.com/news/investigations/bill-would-allow-library-cards-prescriptions-labels-other-documents-as-voter-id-at-polls",
+            "date": "2026-12-15",
+            "summary": "State Sen. Jose Menendez filed Senate Bill 102 to add more than two dozen documents, including library cards and prescription labels, as acceptable voter ID at Texas polls."
+          }
+        ],
+        "VA": [
+          {
+            "title": "Sen. New Craig proposes cutting early voting period from 45 days to 15",
+            "source": "Virginia Scope",
+            "url": "https://www.virginiascope.com/sen-new-craig-proposes-cutting-early-voting-period-from-45-days-to-15/",
+            "date": "2026-12-15",
+            "summary": "Virginia state Sen. Christie New Craig filed SB 864 to shorten the state's in-person early voting window from 45 days to 15 before an election, citing cost concerns for localities."
+          }
+        ],
+        "WI": [
+          {
+            "title": "Should Trump's DOJ get sensitive voter data from Wisconsin? Appeals court appears skeptical",
+            "source": "Wisconsin Public Radio",
+            "url": "https://www.wpr.org/news/trump-administration-doj-sensitive-voter-data-wisconsin-appeals-court",
+            "date": "2026-12-10",
+            "summary": "A three-judge 7th Circuit panel appeared skeptical of the Justice Department's bid to obtain Wisconsin's full voter registration list, which the state's Elections Commission has withheld on privacy grounds."
+          }
+        ],
+        "WY": [
+          {
+            "title": "You're fired: Wyoming lawmakers look to give citizens the right to recall local pols",
+            "source": "WyoFile",
+            "url": "https://wyofile.com/youre-fired-wyoming-lawmakers-look-to-give-citizens-the-right-to-recall-local-pols/",
+            "date": "2026-12-11",
+            "summary": "A Wyoming legislative committee voted to sponsor a bill letting voters recall municipal officers and county commissioners through signatures from 30% of registered voters."
+          }
+        ]
+      }
     }
   ]
 }
