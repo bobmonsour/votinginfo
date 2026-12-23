@@ -41213,6 +41213,21 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-23",
+      "time": "06:00",
+      "states": {
+        "MS": [
+          {
+            "title": "Meet the Candidates for Senate District 34 in the Dec. 22 Special Election",
+            "source": "Mississippi Free Press",
+            "url": "https://www.mississippifreepress.org/meet-the-candidates-for-senate-district-34-in-the-dec-22-special-election/",
+            "date": "2026-12-21",
+            "summary": "Three candidates are running in the Dec. 22 special election for Senate District 34, covering Forrest, Jasper and Jones counties, a seat vacated by former Sen. Juan Barnett's retirement."
+          }
+        ]
+      }
     }
   ]
 }
