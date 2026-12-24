@@ -41243,6 +41243,39 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-24",
+      "time": "06:00",
+      "states": {
+        "AL": [
+          {
+            "title": "Alabama redistricting fight ended by US Supreme Court",
+            "source": "FOX10 News",
+            "url": "https://www.fox10tv.com/2026/12/18/alabama-redistricting-fight-ended-by-us-supreme-court/",
+            "date": "2026-12-17",
+            "summary": "The U.S. Supreme Court dismissed Alabama's appeal in its congressional redistricting case, leaving the 2023 map in place after Democrats Shomari Figures and Terri Sewell retained their seats in the 2026 midterms."
+          }
+        ],
+        "AK": [
+          {
+            "title": "Alaska pulls out of voter roll deal with Trump administration. Will other states follow suit?",
+            "source": "Votebeat",
+            "url": "https://www.votebeat.org/national/2026/12/14/alaska-noncitizen-voters-trump-justice-department-voter-rolls/",
+            "date": "2026-12-14",
+            "summary": "Alaska's top elections official ended the state's agreement to give its full voter rolls to the Justice Department after the November election, citing changed circumstances following a lawsuit and court setbacks."
+          }
+        ],
+        "OH": [
+          {
+            "title": "Ohio legislative seat flips to a Democrat after recounts of overlooked ballots",
+            "source": "Associated Press",
+            "url": "https://www.cleveland19.com/2026/12/22/ohio-legislative-seat-flips-democrat-after-recounts-overlooked-ballots/",
+            "date": "2026-12-22",
+            "summary": "Democrat David Fournier won Ohio's 44th House District after recounts revealed more than 2,500 early votes were left out of the original Lucas County tally, prompting the resignation or removal of local election board members."
+          }
+        ]
+      }
     }
   ]
 }
