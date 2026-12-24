@@ -41228,6 +41228,21 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-23",
+      "time": "17:00",
+      "states": {
+        "DC": [
+          {
+            "title": "Supreme Court weighs Arizona laws aimed at addressing noncitizen voting",
+            "source": "CBS News",
+            "url": "https://cbsnews.com/news/supreme-court-arizona-proof-of-citizenship-non-citizens",
+            "date": "2026-12-08",
+            "summary": "The Supreme Court heard arguments in RNC v. Mi Familia Vota over Arizona laws requiring documentary citizenship proof for state-form voter registration and regular citizenship checks of voter rolls; a decision is expected by late June."
+          }
+        ]
+      }
     }
   ]
 }
