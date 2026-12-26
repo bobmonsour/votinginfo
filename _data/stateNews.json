@@ -41286,6 +41286,39 @@
       "date": "2026-12-25",
       "time": "06:00",
       "states": {}
+    },
+    {
+      "date": "2026-12-25",
+      "time": "17:00",
+      "states": {
+        "GA": [
+          {
+            "title": "Ga. ordered to revamp election boards after state Supreme Court ruling",
+            "source": "Associated Press",
+            "url": "https://www.wrdw.com/2026/12/21/ga-ordered-revamp-election-boards-after-state-supreme-court-ruling/",
+            "date": "2026-12-21",
+            "summary": "The Georgia Supreme Court unanimously ruled that requiring county election boards to seat nominees from local political parties is an unconstitutional delegation of appointment power, forcing lawmakers to rework how boards are composed."
+          }
+        ],
+        "MO": [
+          {
+            "title": "Denny Hoskins strikes out again as he botches Missouri election certificates — then botches the apology",
+            "source": "Democracy Docket",
+            "url": "https://democracydocket.com/news-alerts/denny-hoskins-strikes-out-again-as-he-botches-missouri-election-certificates-then-botches-the-apology/",
+            "date": "2026-12-23",
+            "summary": "Missouri Secretary of State Denny Hoskins mistakenly issued certificates telling incoming state House members they had won four-year terms instead of two-year terms, and his follow-up apology gave the wrong swearing-in date."
+          }
+        ],
+        "NC": [
+          {
+            "title": "North Carolina Gov. Josh Stein vetoes one omnibus elections bill, signs another in 2026",
+            "source": "Ballotpedia",
+            "url": "https://news.ballotpedia.org/2026/12/23/north-carolina-gov-josh-stein-vetoes-one-omnibus-elections-bill-signs-another-in-2026/",
+            "date": "2026-12-23",
+            "summary": "As North Carolina's General Assembly adjourned its 2026 regular session, Ballotpedia recapped Gov. Josh Stein's veto of an omnibus elections bill that would have shortened early voting and his signing of a separate bill extending ballot-cure deadlines."
+          }
+        ]
+      }
     }
   ]
 }

@@ -1,4 +1,20 @@
 {
   "date": "2026-12-25",
-  "items": []
+  "items": [
+    {
+      "text": "Georgia's Supreme Court forces an overhaul of how county election boards are appointed",
+      "url": "https://www.wrdw.com/2026/12/21/ga-ordered-revamp-election-boards-after-state-supreme-court-ruling/",
+      "abbr": "GA"
+    },
+    {
+      "text": "Missouri's secretary of state botches newly elected lawmakers' term-length certificates",
+      "url": "https://democracydocket.com/news-alerts/denny-hoskins-strikes-out-again-as-he-botches-missouri-election-certificates-then-botches-the-apology/",
+      "abbr": "MO"
+    },
+    {
+      "text": "North Carolina closes its 2026 session with dueling vetoes and signings on elections bills",
+      "url": "https://news.ballotpedia.org/2026/12/23/north-carolina-gov-josh-stein-vetoes-one-omnibus-elections-bill-signs-another-in-2026/",
+      "abbr": "NC"
+    }
+  ]
 }
