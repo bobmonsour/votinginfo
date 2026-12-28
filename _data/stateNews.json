@@ -41319,6 +41319,30 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-28",
+      "time": "06:00",
+      "states": {
+        "ND": [
+          {
+            "title": "Lawmaker's death before primary leads to bill to fix North Dakota election law",
+            "source": "North Dakota Monitor",
+            "url": "https://northdakotamonitor.com/2026/12/16/lawmakers-death-before-primary-leads-to-bill-to-fix-north-dakota-election-law/",
+            "date": "2026-12-16",
+            "summary": "After Rep. Liz Conmy's death in a plane crash left no mechanism to replace her on the primary ballot, lawmakers introduced bipartisan 'Liz's Law' to let parties name a replacement candidate when one dies between the filing deadline and the primary."
+          }
+        ],
+        "PA": [
+          {
+            "title": "Pennsylvania changes how district attorney vacancies are filled, enacts two other election laws in 2026",
+            "source": "Ballotpedia",
+            "url": "https://news.ballotpedia.org/2026/12/23/pennsylvania-changes-how-district-attorney-vacancies-are-filled-enacts-two-other-election-laws-in-2026/",
+            "date": "2026-12-23",
+            "summary": "Gov. Josh Shapiro signed three election-related bills in 2026, including SB 418, which changes how district attorney vacancies are filled in most counties, and two bills addressing municipal consolidation referendums and borough council vacancies."
+          }
+        ]
+      }
     }
   ]
 }
