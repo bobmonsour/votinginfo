@@ -41343,6 +41343,39 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-28",
+      "time": "17:00",
+      "states": {
+        "AZ": [
+          {
+            "title": "Arizona Republicans' fight to kill 'dark money' ban could be dropped by incoming Democrats",
+            "source": "KJZZ",
+            "url": "https://www.kjzz.org/politics/2026-12-17/arizona-republicans-fight-to-kill-dark-money-ban-could-be-dropped-by-incoming-democrats",
+            "date": "2026-12-17",
+            "summary": "With Democrats taking control of the Arizona Legislature, incoming leaders are weighing whether to drop a long-running GOP lawsuit seeking to overturn the voter-approved 'dark money' disclosure law, Proposition 211."
+          }
+        ],
+        "TX": [
+          {
+            "title": "Justice Department will seek Texas voters' personal information as it launches probe into registration failure",
+            "source": "The Texas Tribune",
+            "url": "https://www.texastribune.org/2026/12/23/justice-department-texas-voter-roll-registration-delay-2026-election/",
+            "date": "2026-12-23",
+            "summary": "The U.S. Justice Department told a federal court it plans to seek Texas's unredacted 2026 voter roll and roughly 500,000 backlogged registration applications to investigate a Department of Public Safety processing failure."
+          }
+        ],
+        "WA": [
+          {
+            "title": "Uncounted late ballots dropped dramatically in WA general election",
+            "source": "Washington State Standard",
+            "url": "https://washingtonstatestandard.com/2026/12/09/uncounted-late-ballots-dropped-dramatically-in-wa-general-election/",
+            "date": "2026-12-09",
+            "summary": "Just over 5,000 ballots from Washington's November general election went uncounted for arriving too late, a smaller share than the primary thanks to Postal Service 'extraordinary measures' and more voters using drop boxes."
+          }
+        ]
+      }
     }
   ]
 }

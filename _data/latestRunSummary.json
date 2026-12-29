@@ -2,14 +2,19 @@
   "date": "2026-12-28",
   "items": [
     {
-      "text": "A lawmaker's death before her primary exposes a gap in North Dakota election law",
-      "url": "https://northdakotamonitor.com/2026/12/16/lawmakers-death-before-primary-leads-to-bill-to-fix-north-dakota-election-law/",
-      "abbr": "ND"
+      "text": "Justice Department seeks Texas voters' personal data over registration backlog",
+      "url": "https://www.texastribune.org/2026/12/23/justice-department-texas-voter-roll-registration-delay-2026-election/",
+      "abbr": "TX"
     },
     {
-      "text": "Pennsylvania closes out 2026 with three newly enacted election-related laws",
-      "url": "https://news.ballotpedia.org/2026/12/23/pennsylvania-changes-how-district-attorney-vacancies-are-filled-enacts-two-other-election-laws-in-2026/",
-      "abbr": "PA"
+      "text": "Incoming Arizona Democrats may drop GOP fight against 'dark money' disclosure law",
+      "url": "https://www.kjzz.org/politics/2026-12-17/arizona-republicans-fight-to-kill-dark-money-ban-could-be-dropped-by-incoming-democrats",
+      "abbr": "AZ"
+    },
+    {
+      "text": "Washington sees fewer late-arriving ballots go uncounted in 2026 general election",
+      "url": "https://washingtonstatestandard.com/2026/12/09/uncounted-late-ballots-dropped-dramatically-in-wa-general-election/",
+      "abbr": "WA"
     }
   ]
 }
