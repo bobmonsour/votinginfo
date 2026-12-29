@@ -41376,6 +41376,21 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-29",
+      "time": "06:00",
+      "states": {
+        "GA": [
+          {
+            "title": "Georgia's political earthquake: The votes, victories and fights that defined 2026",
+            "source": "Atlanta News First",
+            "url": "https://www.atlantanewsfirst.com/2026/12/27/georgias-political-earthquake-votes-victories-fights-that-defined-2026/",
+            "date": "2026-12-27",
+            "summary": "A year-end timeline of Georgia's 2026 election cycle, including Keisha Lance Bottoms' win for governor, a Democratic House majority facing court challenges, and new voting-system and recount rules enacted in a June special session."
+          }
+        ]
+      }
     }
   ]
 }
