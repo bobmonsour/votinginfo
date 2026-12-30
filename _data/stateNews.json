@@ -41396,6 +41396,21 @@
       "date": "2026-12-29",
       "time": "17:00",
       "states": {}
+    },
+    {
+      "date": "2026-12-30",
+      "time": "06:00",
+      "states": {
+        "TN": [
+          {
+            "title": "A major transition of power is happening in Tennessee next year. Here's how it will affect you",
+            "source": "WSMV",
+            "url": "https://www.wsmv.com/2026/12/22/major-transition-power-is-happening-tennessee-next-year-heres-how-it-will-affect-you/",
+            "date": "2026-12-22",
+            "summary": "Tennessee's 2026 election results usher in a wave of new leadership for 2027, including Marsha Blackburn becoming the state's first female governor, new members of Congress and the legislature, and county-level vote shifts toward Democrats."
+          }
+        ]
+      }
     }
   ]
 }
