@@ -41426,6 +41426,30 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-31",
+      "time": "06:00",
+      "states": {
+        "HI": [
+          {
+            "title": "Federal judge issues injunction against new Hawaii law on corporate political spending",
+            "source": "Hawaii News Now",
+            "url": "https://www.hawaiinewsnow.com/2026/12/19/federal-judge-issues-injunction-against-new-hawaii-law-corporate-political-spending/",
+            "date": "2026-12-18",
+            "summary": "A federal judge temporarily blocked Hawaii from enforcing its new corporate election-spending law against the Grassroot Institute of Hawaii, ruling the nonprofit's election-related speech is likely protected by the First Amendment."
+          }
+        ],
+        "VA": [
+          {
+            "title": "Virginia constitutional amendments signed into law",
+            "source": "WDBJ7",
+            "url": "https://www.wdbj7.com/2026/12/16/virginia-constitutional-amendments-signed-into-law/",
+            "date": "2026-12-16",
+            "summary": "Gov. Abigail Spanberger signed three voter-approved constitutional amendments into law, including one restoring voting rights to people with felony convictions once released from incarceration."
+          }
+        ]
+      }
     }
   ]
 }

@@ -1,10 +1,15 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "items": [
     {
-      "text": "New York adds signature affirmation statement to mail ballot envelopes",
-      "url": "https://nysfocus.com/interactives/2026-veto-watch/days/2026-12-14/",
-      "abbr": "NY"
+      "text": "Federal judge blocks Hawaii from enforcing new corporate election-spending law",
+      "url": "https://www.hawaiinewsnow.com/2026/12/19/federal-judge-issues-injunction-against-new-hawaii-law-corporate-political-spending/",
+      "abbr": "HI"
+    },
+    {
+      "text": "Virginia enacts voter-approved amendment restoring felon voting rights after release",
+      "url": "https://www.wdbj7.com/2026/12/16/virginia-constitutional-amendments-signed-into-law/",
+      "abbr": "VA"
     }
   ]
 }
