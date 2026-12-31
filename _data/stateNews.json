@@ -41411,6 +41411,21 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-30",
+      "time": "17:00",
+      "states": {
+        "NY": [
+          {
+            "title": "Hochul signs bill adding signature affirmation statement to mail ballot envelopes",
+            "source": "New York Focus",
+            "url": "https://nysfocus.com/interactives/2026-veto-watch/days/2026-12-14/",
+            "date": "2026-12-14",
+            "summary": "Gov. Kathy Hochul signed S5183 (Chapter 463), which requires a signature affirmation statement on the envelopes used by early mail voters, absentee voters, and special presidential voters."
+          }
+        ]
+      }
     }
   ]
 }
