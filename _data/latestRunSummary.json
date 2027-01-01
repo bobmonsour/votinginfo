@@ -1,4 +1,20 @@
 {
-  "date": "2026-12-31",
-  "items": []
+  "date": "2027-01-01",
+  "items": [
+    {
+      "text": "Florida bars several forms of voter ID as citizenship-check law takes effect Jan. 1",
+      "url": "https://www.nbcmiami.com/news/local/florida-is-changing-which-ids-you-can-use-to-vote-in-2027-heres-what-to-know-2/3901742/",
+      "abbr": "FL"
+    },
+    {
+      "text": "Georgia Supreme Court pauses ruling that had overturned a Democratic House win",
+      "url": "https://www.wrdw.com/2026/12/28/ga-supreme-court-pauses-ruling-that-overturned-democratic-house-victory/",
+      "abbr": "GA"
+    },
+    {
+      "text": "Virginia's automatic felony voting-rights restoration amendment takes effect Jan. 1",
+      "url": "https://www.whro.org/virginia-government/2026-12-29/new-virginia-laws-taking-effect-in-january-2027",
+      "abbr": "VA"
+    }
+  ]
 }

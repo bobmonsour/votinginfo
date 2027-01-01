@@ -41450,6 +41450,39 @@
           }
         ]
       }
+    },
+    {
+      "date": "2027-01-01",
+      "time": "06:00",
+      "states": {
+        "FL": [
+          {
+            "title": "Florida is changing how it verifies voters' citizenship. Here's what to know",
+            "source": "NBC6 Miami",
+            "url": "https://www.nbcmiami.com/news/local/florida-is-changing-which-ids-you-can-use-to-vote-in-2027-heres-what-to-know-2/3901742/",
+            "date": "2026-12-29",
+            "summary": "Starting Jan. 1, 2027, Florida's HB 991 requires citizenship verification checks for new and updated voter registrations and stops accepting several forms of ID, including student IDs and retirement-center IDs, at the polls."
+          }
+        ],
+        "GA": [
+          {
+            "title": "Ga. Supreme Court pauses ruling that overturned Democratic House victory",
+            "source": "WRDW",
+            "url": "https://www.wrdw.com/2026/12/28/ga-supreme-court-pauses-ruling-that-overturned-democratic-house-victory/",
+            "date": "2026-12-28",
+            "summary": "Georgia's Supreme Court temporarily stayed a lower court ruling that had invalidated Democrat David Dillie's win in House District 161 over a residency/eligibility dispute, letting him keep his seat while the case continues."
+          }
+        ],
+        "VA": [
+          {
+            "title": "New Virginia laws taking effect in January",
+            "source": "WHRO/VPM",
+            "url": "https://www.whro.org/virginia-government/2026-12-29/new-virginia-laws-taking-effect-in-january-2027",
+            "date": "2026-12-29",
+            "summary": "Virginia's voter-approved constitutional amendment automatically restoring voting rights to people with felony convictions upon release from incarceration takes effect Jan. 1, 2027, ending the governor's discretionary role in rights restoration."
+          }
+        ]
+      }
     }
   ]
 }
