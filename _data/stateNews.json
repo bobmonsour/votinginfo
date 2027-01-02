@@ -41483,6 +41483,48 @@
           }
         ]
       }
+    },
+    {
+      "date": "2027-01-01",
+      "time": "17:00",
+      "states": {
+        "AR": [
+          {
+            "title": "These states will ring in 2027 with restrictive new voting laws",
+            "source": "Democracy Docket",
+            "url": "https://www.democracydocket.com/news-alerts/these-states-will-ring-in-2027-with-restrictive-new-voting-laws/",
+            "date": "2026-12-29",
+            "summary": "Arkansas' Issue 1, approved by voters in November, enshrines a citizen-only voting requirement in the state constitution; advocates warn it could pave the way for further voting restrictions even though noncitizen voting was already illegal."
+          }
+        ],
+        "IN": [
+          {
+            "title": "Indiana Supreme Court explains decision in 3-vote Republican legislative primary",
+            "source": "Indiana Capital Chronicle",
+            "url": "https://indianacapitalchronicle.com/2026/12/17/indiana-supreme-court-explains-decision-in-3-vote-republican-legislative-primary/",
+            "date": "2026-12-17",
+            "summary": "The Indiana Supreme Court ruled the state Recount Commission abused its discretion in throwing out six absentee ballots cast for Sen. Spencer Deery over missing clerk seals/signatures, in a tight GOP primary against a Trump-endorsed challenger."
+          }
+        ],
+        "NE": [
+          {
+            "title": "These states will ring in 2027 with restrictive new voting laws",
+            "source": "Democracy Docket",
+            "url": "https://www.democracydocket.com/news-alerts/these-states-will-ring-in-2027-with-restrictive-new-voting-laws/",
+            "date": "2026-12-29",
+            "summary": "A new Nebraska law (LB 1075) taking effect shortens the ballot-cure period from seven days to three, requiring voters who cast provisional ballots to bring ID to their election commissioner or county clerk by the Friday after the election."
+          }
+        ],
+        "WV": [
+          {
+            "title": "These states will ring in 2027 with restrictive new voting laws",
+            "source": "Democracy Docket",
+            "url": "https://www.democracydocket.com/news-alerts/these-states-will-ring-in-2027-with-restrictive-new-voting-laws/",
+            "date": "2026-12-29",
+            "summary": "Two West Virginia mail-voting restrictions take effect in January: voters with disabilities can no longer cite difficulty reaching early voting sites as grounds for a mail ballot, and some U.S. citizens abroad who never lived in the state lose eligibility to request one for local or state races."
+          }
+        ]
+      }
     }
   ]
 }

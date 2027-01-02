@@ -2,19 +2,21 @@
   "date": "2027-01-01",
   "items": [
     {
-      "text": "Florida bars several forms of voter ID as citizenship-check law takes effect Jan. 1",
-      "url": "https://www.nbcmiami.com/news/local/florida-is-changing-which-ids-you-can-use-to-vote-in-2027-heres-what-to-know-2/3901742/",
-      "abbr": "FL"
+      "text": "Indiana Supreme Court says Recount Commission wrongly tossed ballots in 3-vote primary",
+      "url": "https://indianacapitalchronicle.com/2026/12/17/indiana-supreme-court-explains-decision-in-3-vote-republican-legislative-primary/",
+      "abbr": "IN"
     },
     {
-      "text": "Georgia Supreme Court pauses ruling that had overturned a Democratic House win",
-      "url": "https://www.wrdw.com/2026/12/28/ga-supreme-court-pauses-ruling-that-overturned-democratic-house-victory/",
-      "abbr": "GA"
+      "text": "Nebraska, West Virginia, Arkansas laws tighten voting rules as 2027 begins",
+      "url": "https://www.democracydocket.com/news-alerts/these-states-will-ring-in-2027-with-restrictive-new-voting-laws/"
     },
     {
-      "text": "Virginia's automatic felony voting-rights restoration amendment takes effect Jan. 1",
-      "url": "https://www.whro.org/virginia-government/2026-12-29/new-virginia-laws-taking-effect-in-january-2027",
-      "abbr": "VA"
+      "text": "Nebraska shortens ballot-cure window from seven days to three",
+      "abbr": "NE"
+    },
+    {
+      "text": "West Virginia narrows mail-ballot eligibility for disabled and overseas voters",
+      "abbr": "WV"
     }
   ]
 }
